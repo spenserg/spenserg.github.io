@@ -6,13 +6,17 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 
 		case "ANU": // Antigua/V C BIRD INTL
 			switch (arvl) {
-				case "CLT": // ANU-CLT // Updated 01-01-1965
+				case "CLT": // ANU-CLT // Updated 11-28-2026
+					result += "<!-- Updated 11-28-2026 P -->";
 					result += "<br/><br/><b>Standard Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"\" readonly>"; // TODO
+					result += "<br/><input style=\"width:75%\" value=\"TAPA ELOPO Y290 SLUGO Y355 HELAX L450 LETON L451 JAINS Y436 PITRW STOCR7 KCLT\" readonly>";
+					result += "<br/><br/>North/L455<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"TAPA ELOPO B520 PJM SLUGO Y355 PLING M423 LENNT L455 DUNIG L375 JAINS Y436 PITRW STOCR7 KCLT\" readonly>";
+					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"TAPA ANU ELOPO Y318 DONQU Y185 MANLE Q89 SHRKS Q77 WIGVO PONZE BANKR8 KCLT\" readonly>";
 					break;
-				case "MIA": // ANU-MIA // Updated 01-01-1965
+				case "MIA": // ANU-MIA // Updated 11-28-2026
+					result += "<!-- Updated 11-28-2026 P -->";
 					result += "<br/><br/><b>Standard Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"\" readonly>"; // TODO
+					result += "<br/><input style=\"width:75%\" value=\"TAPA ELOPO L577 STIIV Y280 ACONY Y308 MADIZ VIICE2 KMIA\" readonly>";
 					break;
 				case "JFK": // ANU-JFK // Updated 01-01-1965
 					result += "<br/><br/><b>Standard Route:</b>";
@@ -291,7 +295,7 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 			switch (arvl) {
 				case "DFW": // CUU-DFW // Updated 01-01-1965
 					result += "<br/><br/><b>Standard Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"\" readonly>"; // TODO
+					result += "<br/><input style=\"width:75%\" value=\"TNCC DIBOK UL795 ALTIB UM779 ZEUSS VIICE2 KMIA\" readonly>";
 					break;
 			}
 		break; // End of CUU
@@ -369,9 +373,10 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 
 		case "GCM": // Georgetown/OWEN ROBERTS INTL
 			switch (arvl) {
-				case "CLT": // GCM-CLT // Updated 01-01-1965
+				case "CLT": // GCM-CLT // Updated 11-28-2026
 					result += "<br/><br/><b>Standard Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"\" readonly>"; // TODO
+					result += "<br/><input style=\"width:75%\" value=\"$OPT UCL UG448 IKBIX Y183 PEAKY Q87 VIYAP PONZE BANKR8 KCLT\" readonly>";
+					result += "<br/><b>As of 2026-11-28, opt likes GOPEY-KNOST but ZMA will reroute to Q87 before PEAKY<\/b>";
 					break;
 				case "DFW": // GCM-DFW // Updated 01-01-1965
 					result += "<br/><br/><b>Standard Route:</b>";
@@ -381,9 +386,12 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 					result += "<br/><br/><b>Standard Route:</b>";
 					result += "<br/><input style=\"width:75%\" value=\"\" readonly>"; // TODO
 					break;
-				case "ORD": // GCM-ORD // Updated 01-01-1965
+				case "ORD": // GCM-ORD // Updated 11-28-2026
+					result += "<!-- Updated 11-28-2026 P -->";
 					result += "<br/><br/><b>Standard Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"\" readonly>"; // TODO
+					result += "<br/><input style=\"width:75%\" value=\"MWCR GCM UG877 UCL UG448 IKBIX Y183 PEAKY Q118 HEVAN BONNT VEECK5 KORD\" readonly>";
+					result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MWCR GCM UG877 UCL UG448 IKBIX Y183 PEAKY Q87 VIYAP Q69 GURGE Q93 HEVAN BONNT VEECK5 KORD\" readonly>";
+					result += "<br/>West<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MWCR GCM UG448 ATUVI UL674 FUNKO UL465 SHARQ L465 PLNDR L214 LEV J35 MEM J187 FTZ TRTLL6 KORD\" readonly>";
 					break;
 				case "PHL": // GCM-PHL // Updated 01-01-1965
 					result += "<br/><br/><b>Standard Route:</b>";
@@ -788,7 +796,6 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 			switch (arvl) {
 				case "DFW": // PUJ-DFW // Updated 01-01-1965
 					result += "<!-- Updated 01-01-1965 -->";
-					
 					break;
 				case "JFK": // PUJ-JFK // Updated 08-22-2026
 					result += "<!-- Updated 08-22-2026 P -->";
@@ -796,6 +803,12 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 					result += "<br/><br/>East/L459<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MDPC CHUMA Y315 KEEKA L459 SAVIK Y486 MOUGH Y495 CAMRN CAMRN5 KJFK\" readonly>";
 					result += "<br/>West/L453<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MDPC PIXAR UW10 ASIVO L453 CERDA Y439 SLUKA L452 OXANA AR8 ECG KALDA Q108 SIE CAMRN5 KJFK\" readonly>";
 					result += "<br/><br/>West via ZFP<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MDPC MALVN Y396 RUMFO Y441 ZQA BR65V ZFP WOLFO AR18 FLRDA SAGGY CHIEZ Q161 KALDA Q108 SIE CAMRN5 KJFK\" readonly>";
+					break;
+				case "PHL": // PUJ-PHL // Updated 11-28-2026
+					result += "<!-- Updated 11-28-2026 P -->";
+					result += "<br/><br/><b>Standard Route:</b>";
+					result += "<br/><input style=\"width:75%\" value=\"MDPC CHUMA Y315 DOZGO Y185 DONQU L454 OKONU DCT LYNUS B24 DASHA JIIMS4 KPHL\" readonly>";
+					result += "<br/><br/>West<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MDPC DCY UL216 LERED L216 GTK BR1L BRRGO L463 NUCAR Y307 CARPX Y323 RROOO IDOLS SKARP Q101 KALDA ZJAAY JIIMS4 KPHL\" readonly>";
 					break;
 			}
 		break; // End of PUJ
