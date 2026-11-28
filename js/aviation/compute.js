@@ -468,15 +468,16 @@ compute = function(str_override = "") {
 			var rls_regex = /Release\s(\d+\.\d+)\n\nfp\-number/g;
 			var dct_regex = /VIA\n\s*([^\s]+)\s*\n/g;
 			var eta_regex = /FUEL\t[^\n]+\nS\s\d+\n[\d\:]*\n\d+\nE\s\d+\n[\d\:]+\n(\d+)\n/g;
-			var arrfuel_regex = /Fuels\n\n\(FAA\)\n\n(\d+)\t/g;
+			var arrfuel_regex = /Fuels\n\n\([^\)]*\)\n\n(\d+)\t/g;
 			var desk_regex = /Desk\:\s(FD\d+)/g;
 			var via_regex = /Set\n\n\[\+\]\n\n([^\n]+)\n/g;
 			if (fkeystxt.match(rls_regex) && fkeystxt.match(dct_regex) && fkeystxt.match(via_regex)) {
+				var tmp_arr_fuel = arrfuel_regex.exec(fkeystxt);
 				output += '<hr><textarea rows="8" cols="80">ACR N' + result[5] + ' FTM/ACK¶\n' +
 					'RLS AMD ' + rls_regex.exec(fkeystxt)[1] + ' // ATC RRTE¶\n' +
 					'PPOS ' + (via_regex.exec(fkeystxt)[1]).replaceAll(/[A-Z]{4}\/F\d+\s/g,"") + '¶\n' +
 					'ETA ' + eta_regex.exec(fkeystxt)[1] + 'Z¶\n' +
-					'EST ARR FUEL ' + (Math.floor(parseInt(arrfuel_regex.exec(fkeystxt)[1])/100)*100) + '¶\n' +
+					'EST ARR FUEL ' + ((tmp_arr_fuel == null) ? "XXXXX" : ((Math.floor(parseInt(tmp_arr_fuel[1])/100)*100))) + '¶\n' +
 					desk_regex.exec(fkeystxt)[1] + ' SG';
 				output += '</textarea>';
 			}
