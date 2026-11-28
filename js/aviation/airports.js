@@ -16,7 +16,7 @@ vaa_parse = function (fkeystxt = "") {
 
 get_right_box_info = function (dptr = "XXX", arvl = "XXX", tail = null, ac_type = null) {
 	// FAA airport link
-	var result = '<br/>FAA Airport Info: <a href="https://weathercams.faa.gov/map/-86.70639,33.68144,-80.69413,36.36651/airport/' +
+	var result = 'FAA Airport Info: <a href="https://weathercams.faa.gov/map/-86.70639,33.68144,-80.69413,36.36651/airport/' +
 		dptr + '/details/pdfs" target="_blank">' + dptr + '<\/a>&nbsp;&nbsp;&nbsp;' + 
 		'<a href="https://weathercams.faa.gov/map/-86.70639,33.68144,-80.69413,36.36651/airport/' + arvl +
 		'/details/pdfs" target="_blank">' + arvl + '<\/a>';
