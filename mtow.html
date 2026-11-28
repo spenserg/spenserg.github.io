@@ -28,12 +28,21 @@
 </head>
 
 <body>
-	FKeys Page: <textarea id="outbound" rows="5">https://prod-1-public.fk.aa.com</textarea>&nbsp;
-	<textarea id="ob_copy" rows="5" hidden></textarea>&nbsp;&nbsp
+	<div class="container">
+		<div class="row">
+			<div class="col-6">
+				FKeys Page: <textarea id="outbound" rows="5">https://prod-1-public.fk.aa.com</textarea>&nbsp;
+				<textarea id="ob_copy" rows="5" hidden></textarea>
+			</div>
+			<div class="col-6">
+				<div id="black_box"></div>
+			</div>
+		</div>
+	</div>
 	<button id="go_button" onclick="compute()">Go</button>&nbsp;&nbsp;
 	<button onclick="clear_input(0)">Clear</button>&nbsp;&nbsp;
 	<button onclick="restore_last()">Refresh/Run Previous</button>&nbsp;&nbsp;
-	<button onclick="clear_input(1)">Clear All</button>&nbsp;&nbsp;
+	<button onclick="clear_input(1)">Clear All</button>
 	<div id="total"></div>
 </body>
 
