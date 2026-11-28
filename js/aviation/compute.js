@@ -281,7 +281,8 @@ compute = function(str_override = "") {
 
 /* LEFT BOX */
 
-		output = '<div class="container text-left" style="margin:0;padding:5"><div class="row"><div class="col-6">' + result[3] + '&nbsp;&nbsp;&nbsp;' +
+		// output = '<div class="container text-left" style="margin:0;padding:5"><div class="row"><div class="col-6">' + 
+		output = '<div style="margin:0;padding:5">' + result[3] + '&nbsp;&nbsp;&nbsp;' +
 			(is_domestic(result[1], false) ? ('<span style="cursor:pointer" onclick="$(\'#dom_fir\').toggle()">' + result[1] + '</span><span id="dom_fir" style="display:none">&nbsp;&nbsp;(' + get_fir(result[1]) + ")</span>") : (convert_iata(result[1]) + '&nbsp;/&nbsp;' + convert_icao(result[1]))) +
 			'&nbsp;&nbsp;&nbsp;' + result[5] + '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;' +  
 			((result[4].localeCompare("000000") == 0) ? ('&nbsp;&nbsp;<b style="color:red">No Capt Assigned<\/b>') : result[4]) + "<br/>" + output;
@@ -335,17 +336,20 @@ compute = function(str_override = "") {
 				output += "<br/>Ferry Fuel: <b>" + tmpregc[1] + "</b>";
 			}
 		}
+		output += '</div>';
 
 /* RIGHT BOX */
-		output += '</div><div class="col-6" style="border:2px solid black;font-size:12px">';
-		output += get_right_box_info(result[1], result[2], result[5], ac_type);
 		var cutoff_info = get_cutoff(result[1]);
 		// [ZTL, KZTLZQZX, Y, 35, 120]
-		output += "<br/>" + result[1] + " FIR: " + get_fir(result[1]) + " (" + cutoff_info[4] + " mins)" +
+
+		var right_box_html = '<div style="padding:5px;border:2px solid black;font-size:12px">' +
+			get_right_box_info(result[1], result[2], result[5], ac_type) +
+			"<br/>" + result[1] + " FIR: " + get_fir(result[1]) + " (" + cutoff_info[4] + " mins)" +
 			"<br/>Cutoff " + ("TODO") + // TODO add time until cutoff
 			"<br/>Refile " + ("TODO") + // TODO add time until refile
-			'</div></div></div>';
-		
+			'</div>';
+		$("#black_box").html(right_box_html);
+
 /* FP NOTES */
 
 		// A320 max autoland
