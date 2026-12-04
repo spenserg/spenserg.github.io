@@ -207,6 +207,22 @@ airport_extra = function (dptr = "XXX", arvl = "XXX", tail = null, ac_type = nul
 		case "MIA":
 			// result += "<br/>MIA - GLADZ EAST FLOW // BNGOS WEST FLOW"; // TODO: Is this still a thing?
 			break;
+		case "MKE":
+			result += "<br/><b>MKE Departure Routes:</b>";
+			result += "&nbsp;&nbsp;&nbsp;<button type='button' id='cfsd_desc_button' onclick='$(\"#cfsd_desc_text\").toggle(); $(\"#cfsd_desc_button\").text(($(\"#cfsd_desc_button\").text().includes(\"Show\")) ? \"Hide Routes\" : \"Show Routes\");'>Show Routes</button>";
+			result += "<span id='cfsd_desc_text' style='display:none;'><br/>" +
+				"MKE - DEP to NE: .. <input style=\"width:15em\" value=\"KMKE SQUIB MKG MONEE\" readonly> ..<br/>" +
+				"MKE - DEP to NE: .. <input style=\"width:15em\" value=\"KMKE SQUIB MKG HOCKE\" readonly> ..<br/>" +
+				"MKE - DEP to E: .. <input style=\"width:15em\" value=\"KMKE UECKR6 SAMPL ADIME GERBS\" readonly> ..<br/>" +
+				"MKE - DEP to E: .. <input style=\"width:15em\" value=\"KMKE UECKR6 SAMPL ADIME OTENS ANEWA\" readonly> ..<br/>" +
+				"MKE - DEP to SE: .. <input style=\"width:15em\" value=\"KMKE UECKR6 DELHI EMMLY TTH PXV\" readonly> ..<br/>" +
+				"MKE - DEP to SW: .. <input style=\"width:15em\" value=\"KMKE ACCRA5 ACCRA RBS\" readonly> ..<br/>" +
+				"MKE - DEP to W: .. <input style=\"width:15em\" value=\"KMKE GREAS JAYEX\" readonly> ..<br/>" +
+				"MKE - DEP to W: .. <input style=\"width:15em\" value=\"KMKE GREAS SIBER\" readonly> ..<br/>" +
+				"MKE - DEP to NW: .. <input style=\"width:15em\" value=\"KMKE HAWKN DLL J34\" readonly> ..<br/>" +
+				"MKE - DEP to NW: .. <input style=\"width:15em\" value=\"KMKE HAWKN GEP J70\" readonly> ..<br/>" +
+				"</span>";
+			break;
 		case "MRY":
 			result += "<br/>MRY - Run VAA if departing Rwy 10R";
 			break;
@@ -226,6 +242,36 @@ airport_extra = function (dptr = "XXX", arvl = "XXX", tail = null, ac_type = nul
 				result += "<br/><b>MIILS<\/b>: <input style=\"width:75%\" value=\"KORD EBAKE WISMO POSTS PADDE SVM Q907 MIILS\" readonly>";
 			} else {
 				result += "<br/><b>ORD - Is 22L set as primary?<\/b>";
+				result += "<br/><b>ORD Departure Routes:</b>";
+				result += "&nbsp;&nbsp;&nbsp;<button type='button' id='cfsd_desc_button' onclick='$(\"#cfsd_desc_text\").toggle(); $(\"#cfsd_desc_button\").text(($(\"#cfsd_desc_button\").text().includes(\"Show\")) ? \"Hide Routes\" : \"Show Routes\");'>Show Routes</button>";
+				result += "<span id='cfsd_desc_text' style='display:none;'><br/>" +
+					// "ORD - DEP to N: .. <input style=\"width:20em\" value=\"KORD RAYNR BRTMN TAAYZ PETTY TVC\" readonly> ..<br/>" +
+					// "ORD - DEP to N: .. <input style=\"width:20em\" value=\"KORD RAYNR BRTMN TAAYZ PETTY PECOK ASP\" readonly> ..<br/>" +
+					// "ORD - DEP to NE: .. <input style=\"width:20em\" value=\"KORD RAYNR BRTMN TAAYZ PETTY MKG\" readonly> ..<br/>" +
+					"ORD - DEP to NE: .. <input style=\"width:24em\" value=\"KORD RAYNR BRTMN TAAYZ PETTY MELRR HOCKE\" readonly> ..<br/>" +
+					"ORD - DEP to NE: .. <input style=\"width:19em\" value=\"KORD EBAKE WISMO POSTS PADDE SVM\" readonly> ..<br/>" +
+					// "ORD - DEP to E: .. <input style=\"width:20em\" value=\"KORD DUFEE ELX HAAKK DOXXY SOSIC\" readonly> ..<br/>" +
+					"ORD - DEP to E: .. <input style=\"width:17em\" value=\"KORD MOBLE ADIME EVOTE NELLS\" readonly> ..<br/>" +
+					"ORD - DEP to E: .. <input style=\"width:18em\" value=\"KORD MOBLE ADIME OTENS ANEWA\" readonly>..<br/>" +
+					"ORD - DEP to SE: .. <input style=\"width:18em\" value=\"KORD EARND ELANR EMMLY ETAME\" readonly> EMEGE|FLM ..<br/>" +
+					"ORD - DEP to SE: .. <input style=\"width:20em\" value=\"KORD EARND ELANR EMMLY ERECO IIU\" readonly><br/>" +
+					"ORD - DEP to SE: .. <input style=\"width:21em\" value=\"KORD DENNT DARCY DREGS DUMGE SCOTO\" readonly> ..<br/>" +
+					"ORD - DEP to S: .. <input style=\"width:20em\" value=\"KORD DENNT DARCY DREGS DONVE BWG\" readonly> ..<br/>" +
+					"ORD - DEP to S: .. <input style=\"width:15em\" value=\"KORD CMSKY CARYN CYBIL PXV\" readonly> ..<br/>" +
+					"ORD - DEP to S: .. <input style=\"width:13em\" value=\"KORD BACEN BLOKR BEKKI\" readonly> ENL|FAM ..<br/>" +
+					"ORD - DEP to S: .. <input style=\"width:13em\" value=\"KORD ACITO ADELL ARLYN\" readonly> STL|RZC ..<br/>" +
+					"ORD - DEP to SW: .. <input style=\"width:20em\" value=\"KORD PEKUE PIGGG QUANE CARET ROEZZ\" readonly> MCI|BUM ..<br/>" +
+					"ORD - DEP to SW: .. <input style=\"width:15em\" value=\"KORD PEKUE PIPPN ELYNA STJ\" readonly> ..<br/>" +
+					"ORD - DEP to SW: .. <input style=\"width:16em\" value=\"KORD PEKUE PIPPN ROTTN PWE\" readonly> ..<br/>" +
+					"ORD - DEP to W: .. <input style=\"width:20em\" value=\"KORD OLINN OREOS OBENE OGALE LNK\" readonly> ..<br/>" +
+					"ORD - DEP to W: .. <input style=\"width:16em\" value=\"KORD NOONY NIGHT NITWT OBH\" readonly> ..<br/>" +
+					"ORD - DEP to W: .. <input style=\"width:16em\" value=\"KORD MYKIE MONNY JORDY ONL\" readonly> ..<br/>" +
+					"ORD - DEP to W: .. <input style=\"width:18em\" value=\"KORD MYKIE MONNY IANNA FOD FSD\" readonly> ..<br/>" +
+					"ORD - DEP to NW: .. <input style=\"width:23em\" value=\"KORD PMPKN NEATO DLLAN RONIC BAE J34 ODI\" readonly> ..<br/>" +
+					"ORD - DEP to NW: .. <input style=\"width:23em\" value=\"KORD PMPKN NEATO DLLAN RONIC BAE J70 GEP\" readonly> ..<br/>" +
+					"ORD - DEP to NW: .. <input style=\"width:23em\" value=\"KORD PMPKN NEATO DLLAN RONIC BAE J89 DLH\" readonly> ..<br/>" +
+				"</span>";
+			break;
 			}
 			break;
 		case "PHL":
