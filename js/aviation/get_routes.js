@@ -320,34 +320,34 @@ get_routes = function(dptr = "XXX", arvl = "XXX", tail = null, ac_type = null, r
 
 		case "ATL":
 			switch(arvl) {
-				case "CLT": // ATL-CLT // Updated 05-21-2025
-					result += "<!-- Updated 05-21-2025 P -->";
+				case "CLT": // ATL-CLT // Updated 12-06-2026
+					result += "<!-- Updated 12-06-2026 P -->";
 					result += "<br/><br/><b>Faa Pref Route (Avg FL250):</b>";
-					result += "<br/><input style=\"width:75%\" value=\"KATL PHIIL3 PHIIL CNTLR JONZE8 KCLT\" readonly>";
-					result += "<br/><br/>North<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KATL SMKEY2 BOBBD COMDY FILPZ7 KCLT\" readonly>"; // CDR SK
-					result += "<br/>South<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KATL VRSTY3 NOKIE DBN SAV CHECR STOCR7 KCLT\" readonly>"; // CDR VR
-					result += "<br/><br/><b>Non RNAV</b>";
-					result += "<br/><input style=\"width:75%\" value=\"KATL EATWO SOT LIINN1 KCLT\" readonly>";
-					result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 05-21-2025
-					result += "<!-- Verified with ATCSCC on 05-21-2025 -->";
-					result += "<br/>PH<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL PHIIL3 PHIIL BANKR BANKR5 KCLT\" readonly>";
+					result += "<br/><input style=\"width:75%\" value=\"KATL PHIIL3 PHIIL CNTLR JONZE8 KCLT\" readonly>"; // CDR RP
+					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KATL SMKEY2 BOBBD COMDY FILPZ7 KCLT\" readonly>"; // CDR SK
+					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KATL VRSTY3 NOKIE DBN SAV CHECR STOCR7 KCLT\" readonly>"; // CDR VR
+					// result += "<br/><br/><b>Non RNAV</b>";
+					// result += "<br/><input style=\"width:75%\" value=\"KATL EATWO SOT LIINN1 KCLT\" readonly>";
+					result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 12-06-2026
+					result += "<!-- Verified with ATCSCC on 12-06-2026 -->";
+					result += "<br/>PH<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL PHIIL3 PHIIL BANKR BANKR8 KCLT\" readonly>";
 					result += "<br/>RP<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL PHIIL3 PHIIL CNTLR JONZE8 KCLT\" readonly>";
-					result += "<br/>SK<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL SMKEY2 BOBBD COMDY FILPZ7 KCLT\" readonly>";
-					result += "<br/>VR<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL VRSTY3 NOKIE DBN SAV CHECR STOCR7 KCLT\" readonly>";
+					result += "<br/>SK<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL SMKEY2 BOBBD COMDY FILPZ7 KCLT\" readonly>";
+					result += "<br/>VR<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL VRSTY3 NOKIE DBN SAV CHECR STOCR7 KCLT\" readonly>";
 					break;
-				case "DCA": // ATL-DCA // Updated 05-21-2025
-					result += "<!-- Updated 05-21-2025 P -->";
+				case "DCA": // ATL-DCA // Updated 12-06-2026
+					result += "<!-- Updated 12-06-2026 P -->";
 					result += "<br/><br/><b>Faa Pref Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"KATL JACCC2 KELLN Q56 KIWII WAVES CAPSS4 KDCA\" readonly>";
-					result += "<br/><br/>West<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KATL SMKEY2 BOBBD Q71 KONGO SITTR TRUPS6 KDCA\" readonly>"; // CDR SK
-					result += "<br/>East<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KATL VRSTY3 NOKIE DBN TWINS CAE RDU FUUFF WAVES CAPSS4 KDCA\" readonly>"; // CDR VR
-					result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 05-21-2025
-					result += "<!-- Verified with ATCSCC on 05-21-2025 -->";
-					result += "<br/>PA<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL PADGT2 RAFTN FLM J43 ROD APE J30 LUISE FRDMM7 KDCA\" readonly>";
-					result += "<br/>PL<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL PLMMR3 BURGG SITTR TRUPS6 KDCA\" readonly>";
+					result += "<br/><input style=\"width:75%\" value=\"KATL JACCC2 KELLN Q56 KIWII WAVES CAPSS4 KDCA\" readonly>"; // CDR RP
+					result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KATL VRSTY3 NOKIE DBN TWINS CAE RDU FUUFF WAVES CAPSS4 KDCA\" readonly>"; // CDR VR
+					result += "<br/>West<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KATL SMKEY2 BOBBD Q71 KONGO SITTR TRUPS6 KDCA\" readonly>"; // CDR SK
+					result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 12-06-2026
+					result += "<!-- Verified with ATCSCC on 12-06-2026 -->";
+					result += "<br/>PA<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL PADGT2 RAFTN FLM J43 ROD APE J30 LUISE FRDMM7 KDCA\" readonly>";
+					result += "<br/>PL<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL PLMMR3 BURGG SITTR TRUPS6 KDCA\" readonly>";
 					result += "<br/>RP<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL JACCC2 KELLN Q56 KIWII WAVES CAPSS4 KDCA\" readonly>";
-					result += "<br/>SK<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL SMKEY2 BOBBD Q71 KONGO SITTR TRUPS6 KDCA\" readonly>";
-					result += "<br/>VR<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL VRSTY3 NOKIE DBN TWINS CAE RDU FUUFF WAVES CAPSS4 KDCA\" readonly>";
+					result += "<br/>SK<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL SMKEY2 BOBBD Q71 KONGO SITTR TRUPS6 KDCA\" readonly>";
+					result += "<br/>VR<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KATL VRSTY3 NOKIE DBN TWINS CAE RDU FUUFF WAVES CAPSS4 KDCA\" readonly>";
 					break;
 				case "DFW": // ATL-DFW // Updated 09-27-2026
 					result += "<!-- Updated 09-27-2026 P -->";
@@ -1985,20 +1985,21 @@ KBUF NOSIK ZOHAN OBSTR WYNDE3 KORD
 
 		case "BWI":
 			switch(arvl) {
-				case "CLT": // BWI-CLT // Updated 05-27-2025 // Mandatory Routes checked
-					result += "<!-- Updated 05-27-2025 MP -->";
+				case "CLT": // BWI-CLT // Updated 12-06-2026
+					result += "<!-- Updated 12-06-2026 P -->";
 					result += "<br/><br/><b>Faa Pref Route:</b>";
 					result += "<br/><input style=\"width:75%\" value=\"KBWI TERPZ8 GLANC AIROW CHSLY9 KCLT\" readonly>"; // CDR 00
 					result += "<br/><br/>East<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KBWI CONLE5 SCOOB GUILD Q409 OKNEE MLLET6 KCLT\" readonly>"; // CDR 40
 					result += "<br/>West<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KBWI FOXHL1 OTTTO Q80 WISTA LNDIZ PARQR7 KCLT\" readonly>"; // CDR 60
-					result += "<br/>Full OW<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KBWI DUKPN1 DONIL SIE B24 LYNUS SILLY HOBOH Y488 STERN Y493 TUBBS DIZNY Y436 PITRW STOCR7 KCLT\" readonly>";
-					result += "<br/><br/>NE TO ATL CLT<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KBWI FOXHL1 OTTTO Q68 HVQ LNDIZ PARQR7 KCLT\" readonly>"; // CDR 63
+					result += "<br/><br/>East/Full OW<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KBWI DUKPN1 DONIL SIE B24 LYNUS SILLY HOBOH Y488 STERN Y493 TUBBS DIZNY Y436 PITRW STOCR7 KCLT\" readonly>";
+					result += "<br/><br/>CLT NO CHSLY<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KBWI CONLE5 SCOOB GUILD Q409 OKNEE MLLET6 KCLT\" readonly>";
+					result += "<br/>NE TO ATL CLT<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KBWI FOXHL1 OTTTO Q68 HVQ LNDIZ PARQR7 KCLT\" readonly>"; // CDR 63
 					result += "<br/>NO Q75 1<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KBWI CONLE5 SCOOB GUILD Q409 OKNEE MLLET6 KCLT\" readonly>"; // CDR 41
 					result += "<br/>NO Q75 3<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KBWI FOXHL1 OTTTO Q68 HVQ LNDIZ PARQR7 KCLT\" readonly>"; // CDR 63
-					result += "<br/><br/><b>Non RNAV</b>";
-					result += "<br/><input style=\"width:75%\" value=\"KBWI CSN LYH MAJIC1 KCLT\" readonly>";
-					result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 07-14-2025
-					result += "<!-- Verified with ATCSCC on 07-14-2025 -->";
+					// result += "<br/><br/><b>Non RNAV</b>";
+					// result += "<br/><input style=\"width:75%\" value=\"KBWI CSN LYH MAJIC1 KCLT\" readonly>";
+					result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 12-06-2026
+					result += "<!-- Verified with ATCSCC on 12-06-2026 -->";
 					result += "<br/>00<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBWI TERPZ8 GLANC AIROW CHSLY9 KCLT\" readonly>";
 					result += "<br/>32<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBWI CONLE5 SCOOB COUPN CHSLY9 KCLT\" readonly>";
 					result += "<br/>40<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBWI CONLE5 SCOOB GUILD Q409 OKNEE MLLET6 KCLT\" readonly>";
@@ -2006,7 +2007,7 @@ KBUF NOSIK ZOHAN OBSTR WYNDE3 KORD
 					result += "<br/>55<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBWI TERPZ8 MAULS Q40 FEEDS CITUS WILUM PARQR7 KCLT\" readonly>";
 					result += "<br/>60<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBWI FOXHL1 OTTTO Q80 WISTA LNDIZ PARQR7 KCLT\" readonly>";
 					result += "<br/>63<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBWI FOXHL1 OTTTO Q68 HVQ LNDIZ PARQR7 KCLT\" readonly>";
-					result += "<br/>C1<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBWI CONLE5 SCOOB GUILD Q409 OKNEE MLLET6 KCLT\" readonly>";
+					result += "<br/>C1<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBWI CONLE5 SCOOB GUILD Q409 OKNEE MLLET6 KCLT\" readonly>"; // CLT NO CHSLY
 					break;
 				case "DFW": // BWI-DFW // Updated 05-26-2026
 					result += "<!-- Updated 05-26-2026 P -->";
@@ -2495,18 +2496,18 @@ KBWI FOXHL1 RAMAY EKN HNN IIU ENL STL TRTLL6 KORD
 					// result += "<br/><br/><b>Non RNAV</b>"; // TODDO
 					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 11-01-2025
 					break;
-				case "DFW": // CMH-DFW // Updated 09-27-2026
-					result += "<!-- Updated 09-27-2026 P -->";
+				case "DFW": // CMH-DFW // Updated 12-06-2026
+					result += "<!-- Updated 12-06-2026 P -->";
 					result += "<br/><br/><b>Faa Pref Route:</b>";
 					result += "<br/><input style=\"width:75%\" value=\"KCMH PKACZ TARRY PXV J131 LIT FEWWW SEEVR4 KDFW\" readonly>";
 					result += "<br/><b style=\"color:orange\">As of 03-19-2026 the pref route red bricks unless route restrictions are turned off in adv settings<\/b>";
-					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCMH PKACZ TARRY DQN VHP J110 STL J8 SGF J98 TUL KLAWW VKTRY2 KDFW\" readonly>";
-					result += "<br/><b>NW Arvl:<\/b> .. <input style=\"width:14em\" value=\"TUL IFI HOFFF VKTRY2 KDFW\" readonly>";
+					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCMH PKACZ TARRY DQN VHP J110 STL FSM RRNET SEEVR4 KDFW\" readonly>";
+					result += "<br/><b>NW Arvl:<\/b> .. <input style=\"width:14em\" value=\"SGF J98 TUL KLAWW VKTRY2 KDFW\" readonly>";
 					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCMH PKACZ TARRY FLM BNA SQS YUYUN BEREE3 KDFW\" readonly>";
 					result += "<br/><br/>North via ICT<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCMH PKACZ TARRY DQN VHP J80 MCI ICT HOFFF VKTRY2 KDFW\" readonly>";
 					// result += "<br/><br/><b>Non RNAV</b>";
 					// result += "<br/><input style=\"width:75%\" value=\"KCMH PKACZ TARRY PXV J131 LIT WILBR1 KDFW\" readonly>";
-					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 09-27-2026
+					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-06-2026
 					break;
 				case "JFK": // CMH-JFK // Updated 11-01-2025
 					result += "<br/><br/><b>Faa Pref Route:</b>";
@@ -7623,14 +7624,15 @@ KILM RDU BBDOL PAATS4 KPHL
 					// result += "<br/><input style=\"width:75%\" value=\"KMCI STL J45 BNA J46 VXV LIINN1 KCLT\" readonly>";
 					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 05-13-2026
 					break;
-				case "DCA": // MCI-DCA // Updated 05-29-2025 // Mandatory Routes checked
-					result += "<!-- Updated 05-29-2025 MP -->";
+				case "DCA": // MCI-DCA // Updated 12-06-2026
+					result += "<!-- Updated 12-06-2026 P -->";
 					result += "<br/><br/><b>Faa Pref Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"KMCI LAKES5 COU STL J24 VHP J80 BOWRR LUISE FRDMM7 KDCA\" readonly>";
-					result += "<br/><br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMCI RACER8 SGF TWITS Q36 HITMN Q34 SITTR TRUPS6 KDCA\" readonly>";
-					result += "<br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMCI ROYAL2 TONCE DSM J144 DBQ BAE J34 BUCKO FRDMM7 KDCA\" readonly>";
-					// result += "<br/><br/><b>Non RNAV</b>"; // TODDO
-					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 05-29-2025
+					result += "<br/><input style=\"width:75%\" value=\"KMCI LAKES5 SPI J80 VHP ROD APE J30 BUCKO FRDMM7 KDCA\" readonly>";
+					// result += "<br/><input style=\"width:75%\" value=\"KMCI LAKES5 COU STL J24 VHP J80 BOWRR LUISE FRDMM7 KDCA\" readonly>";
+					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMCI ROYAL2 TONCE DSM J144 DBQ BAE J34 BUCKO FRDMM7 KDCA\" readonly>";
+					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMCI RACER8 SGF TWITS Q36 HITMN Q34 SITTR TRUPS6 KDCA\" readonly>";
+					// result += "<br/><br/><b>Non RNAV</b>";
+					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-06-2026
 					break;
 				case "DFW": // MCI-DFW // Updated 05-13-2026
 					result += "<!-- Updated 05-13-2026 P -->";
