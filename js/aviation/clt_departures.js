@@ -1015,7 +1015,7 @@ clt_departures = function (arvl = "XXX", tail = null, ac_type = null, result = "
 			result += "<!-- Updated 12-12-2026 P -->";
 			// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 12-12-2026
 			result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KCLT BOBZY8 BNA J46 ARG FSM IRW J78 DRK DAFNY SCBBY2 KONT\" readonly>";
-			result += "<br/><b>ZFW Avoid:<\/b> <input style=\"width:21em\" value=\"KCLT BOBZY8 BNA J46 TUL AGGIY Q162 GUP\" readonly> ..";
+			result += "<br/><b>ZFW Avoid: .. <\/b><input style=\"width:26em\" value=\"J46 TUL AGGIY Q162 GUP J96 DRK DAFNY SCBBY2 KONT\" readonly> ..";
 			result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT JOJJO8 CUBIM Q50 IIU J8 STL Q176 CIM J96 DRK DAFNY SCBBY2 KONT\" readonly>";
 			result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ THRSR VLKNN Q30 IZAAC TXK J42 ABI J66 EWM J4 BXK PHRED SCBBY2 KONT\" readonly>";
 			result += "<br/><br/>North via STL<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT JOJJO8 DOOGE Q93 HEVAN VHP J80 HLC SKWYR Q90 NAVJO TOADD Q78 MARUE JCKIE2 KONT\" readonly>";
