@@ -344,9 +344,9 @@ compute = function(str_override = "") {
 
 		var right_box_html = '<div style="padding:5px;border:2px solid black;font-size:12px">' +
 			get_right_box_info(result[1], result[2], result[5], ac_type) +
-			"<br/>" + result[1] + " FIR: " + get_fir(result[1]) + " (" + cutoff_info[4] + " mins)" +
-			"<br/>Cutoff " + ("TODO") + // TODO add time until cutoff
-			"<br/>Refile " + ("TODO") + // TODO add time until refile
+			"<br/>" + result[1] + " FIR: " + get_fir(result[1]) +
+			"<br/>Cutoff: " + ("TODO") + // TODO add time until cutoff
+			"<br/>Drops after " + cutoff_info[4] + " mins" +
 			'</div>';
 		$("#black_box").html(right_box_html);
 
