@@ -1145,7 +1145,7 @@ clt_departures = function (arvl = "XXX", tail = null, ac_type = null, result = "
 		case "PNS": // CLT-PNS // Updated 12-11-2026
 			result += "<!-- Updated 12-11-2026 P -->";
 			result += "<br/><br/><b>Faa Pref Route:</b>";
-			result += "<br/><input style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ MGMRY CEW PENSI KPNS\" readonly>"; // CDR RP
+			result += "<br/><input style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ PIGON CEW PENSI KPNS\" readonly>"; // Based on CDR RP
 			result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT JOJJO8 NOONN VUZ MGM CEW PENSI KPNS\" readonly>";
 			result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT BEAVY9 JENDO MAVRC ALLMA CABLO DEFUN KPNS\" readonly>"; // CDR BE
 			// result += "<br/><br/><b>Non RNAV</b>"; // TODDO
