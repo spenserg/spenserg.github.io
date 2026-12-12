@@ -1011,21 +1011,22 @@ clt_departures = function (arvl = "XXX", tail = null, ac_type = null, result = "
 			result += "<br/>RP<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT BOBZY8 BNA J45 STL IRK LMN MARWI4 KOMA\" readonly>";
 			result += "<br/>WE<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT WEAZL8 CLAWD HNN APE WHETT IOW DSM LANTK2 KOMA\" readonly>";
 			break;
-		case "ONT": // CLT-ONT // Updated 07-07-2025
-			result += "<!-- Updated 07-07-2025 -->";
-			// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 07-07-2025
-			result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KCLT BOBZY8 BNA J46 TUL MMB FTI J8 GUP J96 DRK DAFNY SCBBY2 KONT\" readonly>"; // Playbook TUL 1
+		case "ONT": // CLT-ONT // Updated 12-12-2026
+			result += "<!-- Updated 12-12-2026 P -->";
+			// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 12-12-2026
+			result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KCLT BOBZY8 BNA J46 ARG FSM IRW J78 DRK DAFNY SCBBY2 KONT\" readonly>";
+			result += "<br/><b>ZFW Avoid:<\/b> <input style=\"width:21em\" value=\"KCLT BOBZY8 BNA J46 TUL AGGIY Q162 GUP\" readonly> ..";
 			result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT JOJJO8 CUBIM Q50 IIU J8 STL Q176 CIM J96 DRK DAFNY SCBBY2 KONT\" readonly>";
 			result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ THRSR VLKNN Q30 IZAAC TXK J42 ABI J66 EWM J4 BXK PHRED SCBBY2 KONT\" readonly>";
 			result += "<br/><br/>North via STL<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT JOJJO8 DOOGE Q93 HEVAN VHP J80 HLC SKWYR Q90 NAVJO TOADD Q78 MARUE JCKIE2 KONT\" readonly>";
-			result += "<br/>South via IAH<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ MGMRY CATLN Q22 GUSTI Q56 HRV J2 IAH J86 ELP J50 SSO J4 BXK PHRED SCBBY2 KONT\" readonly>";
-			result += "<br/>South/ZTL Avoid<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KCLT ICONS8 NOOKS CAE SAV AMG DEFUN J2 IAH J86 ELP J50 SSO J4 BXK PHRED SCBBY2 KONT\" readonly>";
+			result += "<br/>South via IAH<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ MGMRY CATLN Q22 GUSTI IAH J86 ELP J50 SSO J4 BXK PHRED SCBBY2 KONT\" readonly>";
+			result += "<br/><b>ZTL Avoid:<\/b> <input style=\"width:22em\" value=\"KCLT ICONS8 NOOKS CAE SAV AMG DEFUN J2\" readonly> ..";
 			result += "<br/><br/>HNKR 1+2<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ THRSR VLKNN Q30 IZAAC SUTTN J52 TXK BYP UKW HNKER CNX J74 SJN J231 NABOB DAFNY SCBBY2 KONT\" readonly>";
 			result += "<br/>LEV WEST<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ MGMRY SJI LEV BOWFN HOODO PSX CARTI HFMAN DLF KOBLE MRF ELP J50 SSO J4 BXK PHRED SCBBY2 KONT\" readonly>";
 			result += "<br/>PNH 1<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ THRSR VUZ J14 PNH J6 DRK DAFNY SCBBY2 KONT\" readonly>";
-			result += "<br/><br/><b>Non RNAV</b>";
-			result += "<br/><input style=\"width:75%\" value=\"KCLT CLT6 PITTY VXV J46 TUL FTI J244 ZUN J78 PKE PSP SETER5 KONT\" readonly>";
-			// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 07-07-2025
+			// result += "<br/><br/><b>Non RNAV</b>";
+			// result += "<br/><input style=\"width:75%\" value=\"KCLT CLT6 PITTY VXV J46 TUL FTI J244 ZUN J78 PKE PSP SETER5 KONT\" readonly>";
+			// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-12-2026
 			break;
 		case "ORD": // CLT-ORD // Updated 06-08-2026
 			result += "<!-- Updated 06-08-2026 P -->";
