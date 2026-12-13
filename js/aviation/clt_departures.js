@@ -957,18 +957,19 @@ clt_departures = function (arvl = "XXX", tail = null, ac_type = null, result = "
 			result += "<br/>RP<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT JOJJO8 CUBIM Q50 IIU J89 OBK KAMMA KKILR4 KMSP\" readonly>";
 			result += "<br/>WE<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT WEAZL8 CLAWD HVQ FWA GIJ KAMMA KKILR4 KMSP\" readonly>";
 			break;
-		case "MSY": // CLT-MSY // Updated 05-01-2026
-			result += "<!-- Updated 05-01-2026 P -->";
+		case "MSY": // CLT-MSY // Updated 12-13-2026
+			result += "<!-- Updated 12-13-2026 P -->";
 			result += "<br/><br/><b>Faa Pref Route:</b>";
 			result += "<br/><input style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ MGMRY CATLN Q56 SJI MNSTR2 KMSY\" readonly>"; // CDR RP
-			result += "<br/><br/>North<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KCLT WEAZL8 CLAWD ZIEBR YOCKY RAMRD MHZ MCB TRSSH2 KMSY\" readonly>"; // CDR WE
+			result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ THRSR JAMMR MERDN TRSSH2 KMSY\" readonly>";
 			result += "<br/>South<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KCLT BEAVY9 JENDO MAVRC ALLMA CEW J2 SJI MNSTR2 KMSY\" readonly>"; // CDR BE
-			result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 05-01-2026
-			result += "<!-- Verified with ATCSCC on 05-01-2026 -->";
-			result += "<br/>BE<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT BEAVY9 JENDO MAVRC ALLMA CEW J2 SJI MNSTR2 KMSY\" readonly>";
-			result += "<br/>BZ<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT BOBZY8 BNA IGB MERDN TRSSH2 KMSY\" readonly>";
+			result += "<br/><br/>North via BNA<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KCLT WEAZL8 CLAWD ZIEBR YOCKY RAMRD MHZ MCB TRSSH2 KMSY\" readonly>"; // CDR WE
+			result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 12-13-2026
+			result += "<!-- Verified with ATCSCC on 12-13-2026 -->";
+			result += "<br/>BE<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT BEAVY9 JENDO MAVRC ALLMA CEW J2 SJI MNSTR2 KMSY\" readonly>";
+			result += "<br/>BZ<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT BOBZY8 BNA IGB MERDN TRSSH2 KMSY\" readonly>";
 			result += "<br/>RP<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ MGMRY CATLN Q56 SJI MNSTR2 KMSY\" readonly>";
-			result += "<br/>WE<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT WEAZL8 CLAWD ZIEBR YOCKY RAMRD MHZ MCB TRSSH2 KMSY\" readonly>";
+			result += "<br/>WE<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT WEAZL8 CLAWD ZIEBR YOCKY RAMRD MHZ MCB TRSSH2 KMSY\" readonly>";
 			break;
 		case "MYR": // CLT-MYR // Updated 11-13-2026
 			result += "<!-- Updated 11-13-2026 P -->";
