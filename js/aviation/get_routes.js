@@ -2525,7 +2525,7 @@ KBWI FOXHL1 RAMAY EKN HNN IIU ENL STL TRTLL6 KORD
 					result += "<br/><input style=\"width:75%\" value=\"KCMH PKACZ TARRY PXV J131 LIT FEWWW SEEVR4 KDFW\" readonly>";
 					result += "<br/><b style=\"color:orange\">As of 03-19-2026 the pref route red bricks unless route restrictions are turned off in adv settings<\/b>";
 					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCMH PKACZ TARRY DQN VHP J110 STL FSM RRNET SEEVR4 KDFW\" readonly>";
-					result += "<br/><b>NW Arvl:<\/b> .. <input style=\"width:14em\" value=\"SGF J98 TUL KLAWW VKTRY2 KDFW\" readonly>";
+					result += "<br/><b>NW Arvl:<\/b> .. <input style=\"width:20em\" value=\"STL J8 SGF J98 TUL KLAWW VKTRY2 KDFW\" readonly>";
 					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCMH PKACZ TARRY FLM BNA SQS YUYUN BEREE3 KDFW\" readonly>";
 					result += "<br/><br/>North via ICT<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCMH PKACZ TARRY DQN VHP J80 MCI ICT HOFFF VKTRY2 KDFW\" readonly>";
 					// result += "<br/><br/><b>Non RNAV</b>";
