@@ -951,21 +951,19 @@ get_routes = function(dptr = "XXX", arvl = "XXX", tail = null, ac_type = null, r
 					result += "<br/>PJ<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBDL CTR CAM Q822 FNT WYNDE3 KORD\" readonly>";
 					result += "<br/>YZ<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBDL CTR CAM Q822 GONZZ FARGN CHAAP Q436 KAYYS WYNDE3 KORD\" readonly>";
 					break;
-				case "PHL": // BDL-PHL // Updated 10-24-2025
-					result += "<!-- Updated 10-24-2025 P -->";
-					result += "<br/><br/><b>Avg FL160:</b>"; // No FAA pref route as of 10-24-2025
-					result += "<br/>VEERS: <input style=\"width:75%\"; value=\"KBDL VEERS WEETS V249 SBJ ARD KPHL\"; readonly>";
-					result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KBDL CSTL9 CCC MANTA Q439 BRIGS JIIMS4 KPHL\" readonly>"; // CDR PJ
-					result += "<br/>West<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KBDL CTR DNY SPUDS7 KPHL\" readonly>"; // CDR D1
+				case "PHL": // BDL-PHL // Updated 12-13-2026
+					result += "<!-- Updated 12-13-2026 P -->";
+					result += "<br/><br/><b>Faa Pref Route (Avg FL160):</b>";
+					result += "<br/><input style=\"width:75%\" value=\"KBDL THUMB1 CCC MANTA Q439 BRIGS JIIMS4 KPHL\" readonly>"; // CDR PJ
 					result += "<br/><br/><b>Non RNAV</b>";
-					result += "<br/><input style=\"width:75%\"; value=\"KBDL CTR DNY SPUDS7 KPHL\"; readonly>"; // CDR D1
+					result += "<br/><input style=\"width:75%\" value=\"KBDL CTR DNY SPUDS7 KPHL\" readonly>"; // CDR D1
 					result += "<br/><input style=\"width:75%\"; value=\"KBDL MAD BEADS T358 BRIGS ACY V184 OOD KPHL\"; readonly>";
-					result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 10-24-2025
-					result += "<!-- Verified with ATCSCC on 10-24-2025 -->";
+					result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 12-13-2026
+					result += "<!-- Verified with ATCSCC on 12-13-2026 -->";
 					result += "<br/>D1<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBDL CTR DNY SPUDS7 KPHL\" readonly>";
 					result += "<br/>EL<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBDL MOBBS T295 LVZ ETX PTW KPHL\" readonly>";
 					result += "<br/>EW<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBDL MAD BEADS T320 BRIGS ACY V184 OOD KPHL\" readonly>";
-					result += "<br/>PJ<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBDL CSTL9 CCC MANTA Q439 BRIGS JIIMS4 KPHL\" readonly>";
+					result += "<br/>PJ<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBDL THUMB1 CCC MANTA Q439 BRIGS JIIMS4 KPHL\" readonly>";
 					break;
 			}
 		break; // End of BDL
@@ -8940,17 +8938,18 @@ KILM RDU BBDOL PAATS4 KPHL
 					result += "<br/>DQ<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPHL DQO BELAY MORTY LITME HIRCK CLTCH KERRK MAULS Q40 NIOLA VUZ MHZ AEX WEEED WLEEE7 KAUS\" readonly>";
 					result += "<br/>PH<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPHL STOEN REEFI EMI J48 CSN FANPO Q40 AEX LFK WEEED WLEEE7 KAUS\" readonly>";
 					break;
-				case "BDL": // PHL-BDL // Updated 02-25-2026
-					result += "<!-- Updated 02-25-2026 P -->";
+				case "BDL": // PHL-BDL // Updated 12-13-2026
+					result += "<!-- Updated 12-13-2026 P -->";
 					result += "<br/><br/><b>Faa Pref Route (Avg FL200):</b>";
 					result += "<br/><input style=\"width:75%\" value=\"KPHL DITCH LUIGI HNNAH Q450 DPK DPK3 KBDL\" readonly>"; // CDR PH
+					result += "<br/><br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KPHL DITCH T416 DRIFT T320 RICED BELTT MAD BRISS KBDL\" readonly>"; // CDR PL
 					// result += "<br/><br/>East: <input style=\"width:75%\" value=\"KPHL DITCH T416 DRIFT T320 RICED KEYED MAD BRISS KBDL\" readonly>";
 					// result += "<br/>West: <input style=\"width:75%\" value=\"KPHL PTW SARAA RAV FQM HNK RKA STELA1 KBDL\" readonly>";
 					result += "<br/><br/>PHLYER NORTH (Max FL090)<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPHL FJC T221 LAAYK T216 JUDDS KBDL\" readonly>"; // CDR FF
 					result += "<br/><br/><b>Non RNAV</b>";
 					result += "<br/><input style=\"width:75%\" value=\"KPHL PTW RAV SEG FQM CFB RKA STELA1 KBDL\" readonly>";
-					result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 02-25-2026
-					result += "<!-- Verified with ATCSCC on 02-25-2026 -->";
+					result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 12-13-2026
+					result += "<!-- Verified with ATCSCC on 12-13-2026 -->";
 					result += "<br/>FF<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPHL FJC T221 LAAYK T216 JUDDS KBDL\" readonly>";
 					result += "<br/>KY<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPHL DITCH T416 JIMEE WAVEY SHIPP BELTT MAD BRISS KBDL\" readonly>";
 					result += "<br/>PH<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPHL DITCH LUIGI HNNAH Q450 DPK DPK3 KBDL\" readonly>";
