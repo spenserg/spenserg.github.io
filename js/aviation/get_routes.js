@@ -1892,15 +1892,16 @@ KBHM RHETT BNA CREEP BLISS J152 JST BOJID2 KPHL
 					result += "<br/>S1<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBUF JHW EWC AIR BUCKO FRDMM7 KDCA\" readonly>";
 					result += "<br/>S2<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KBUF JHW CXR AIR J34 BUCKO FRDMM7 KDCA\" readonly>";
 					break;
-				case "DFW": // BUF-DFW // Updated 07-14-2025
-					result += "<!-- Updated 07-14-2025 P -->";
+				case "DFW": // BUF-DFW // Updated 12-21-2026
+					result += "<!-- Updated 12-21-2026 P -->";
 					result += "<br/><br/><b>Faa Pref Route:</b>";
 					result += "<br/><input style=\"width:75%\" value=\"KBUF DJB ROD PXV J131 LIT FEWWW SEEVR4 KDFW\" readonly>";
-					result += "<br/><br/>South<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KBUF JHW EWC AIR HNN SPAYD VXV VUZ MEI MHZ MLU YUYUN BEREE3 KDFW\" readonly>";
-					result += "<br/>North<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KBUF JHW J554 GIJ J146 JOT J26 ICT HOFFF VKTRY2 KDFW\" readonly>";
-					result += "<br/><br/><b>Non RNAV</b>";
-					result += "<br/><input style=\"width:75%\" value=\"KBUF JHW ROD PXV LIT FINGR9 KDFW\" readonly>";
-					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 07-14-2025
+					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KBUF JHW J554 GIJ RBS J19 STL FSM RRNET SEEVR4 KDFW\" readonly>";
+					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KBUF JHW EWC AIR HNN SPAYD VXV GQO SQS YUYUN BEREE3 KDFW\" readonly>";
+					result += "<br/><br/>NW Arvl<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KBUF JHW J554 GIJ J146 JOT J26 ICT HOFFF VKTRY2 KDFW\" readonly>";
+					// result += "<br/><br/><b>Non RNAV</b>";
+					// result += "<br/><input style=\"width:75%\" value=\"KBUF JHW ROD PXV LIT FINGR9 KDFW\" readonly>";
+					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-21-2026
 					break;
 				case "LGA": // BUF-LGA // Updated 08-10-2026
 					result += "<!-- Updated 08-10-2026 P -->";
@@ -8150,16 +8151,17 @@ KILM RDU BBDOL PAATS4 KPHL
 
 		case "MSN":
 			switch(arvl) {
-				case "CLT": // MSN-CLT // Updated 12-13-2025
-					result += "<!-- Updated 12-13-2025 P -->";
-					// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 12-13-2025
-					result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KMSN WAITS OBK GUS FLM TAFTT PARQR7 KCLT\" readonly>";
-					result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMSN WAITS PMM FWA HNN LNDIZ PARQR7 KCLT\" readonly>";
-					result += "<br/>West<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMSN WAITS OBK CADIZ J89 BVT IIU SKYWA FILPZ7 KCLT\" readonly>";
+				case "CLT": // MSN-CLT // Updated 12-21-2026
+					result += "<!-- Updated 12-21-2026 P -->";
+					// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 12-21-2026
+					result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KMSN WAITS OBK FLM TAFTT PARQR7 KCLT\" readonly>";
+					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMSN WAITS PMM FWA ROD HVQ LNDIZ PARQR7 KCLT\" readonly>";
+					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMSN WAITS OBK CADIZ J89 BVT IIU SKYWA FILPZ7 KCLT\" readonly>";
+					result += "<br/><br/>North via CLE<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMSN BAE J34 DJB J85 NEALS LNDIZ PARQR7 KCLT\" readonly>";
 					result += "<br/><br/>SW Arvl<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KMSN UIN FAM J151 VUZ THRSR BESTT JONZE8 KCLT\" readonly>";
-					result += "<br/><br/><b>Non RNAV</b>";
-					result += "<br/><input style=\"width:75%\" value=\"KMSN WAITS OBK VHP FLM HMV LIINN1 KCLT\" readonly>";
-					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-13-2025
+					// result += "<br/><br/><b>Non RNAV</b>";
+					// result += "<br/><input style=\"width:75%\" value=\"KMSN WAITS OBK VHP FLM HMV LIINN1 KCLT\" readonly>";
+					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-21-2026
 					break;
 				case "DFW": // MSN-DFW // Updated 05-12-2026
 					result += "<!-- Updated 05-12-2026 P -->";
@@ -8209,17 +8211,18 @@ KILM RDU BBDOL PAATS4 KPHL
 					// result += "<br/><br/><b>Non RNAV</b>";
 					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-21-2025
 					break;
-				case "PHX": // MSN-PHX // Updated 10-13-2025
-					result += "<!-- Updated 10-13-2025 P -->";
-					// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 10-13-2025
-					result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KMSN DBQ LNK J146 GLD ALS J102 GUP EAGUL6 KPHX\" readonly>";
-					result += "<br/><br/>North: <input style=\"width:75%\" value=\"KMSN MCW ONL PUB ALS GUP EAGUL6 KPHX\" readonly>";
-					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMSN UIN SGF J78 IRW J6 ZUN EAGUL6 KPHX\" readonly>";
-					result += "<br/><br/>MCW/CIM<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMSN MCW OBH MCK LAA TBE CIM J96 GUP EAGUL6 KPHX\" readonly>";
-					result += "<br/>South via EWM<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMSN UIN SGF RZC ADM ABI J66 EWM PINNG1 KPHX\" readonly>";
-					result += "<br/><br/><b>Non RNAV</b>";
-					result += "<br/><input style=\"width:75%\" value=\"KMSN MCW ONL PUB ALS J102 GUP BUNTR3 KPHX\" readonly>";
-					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 10-13-2025
+				case "PHX": // MSN-PHX // Updated 12-21-2026
+					result += "<!-- Updated 12-21-2026 P -->";
+					// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 12-21-2026
+					result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KMSN DBQ LNK J146 GLD PUB ALS J102 GUP EAGUL6 KPHX\" readonly>";
+					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMSN MCW OBH MCK PUB ALS GUP EAGUL6 KPHX\" readonly>";
+					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMSN DBQ CHASY J18 GCK CIM J96 GUP EAGUL6 KPHX\" readonly>";
+					result += "<br/><br/>North via DEN<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMSN MCW J148 ONL J114 YANKI FQF RSK GUP EAGUL6 KPHX\" readonly>";
+					result += "<br/>South via IRW<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMSN UIN SGF J78 IRW J6 ZUN EAGUL6 KPHX\" readonly>";
+					result += "<br/><br/>South via EWM<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMSN UIN SGF RZC ADM ABI J66 EWM PINNG1 KPHX\" readonly>";
+					// result += "<br/><br/><b>Non RNAV</b>";
+					// result += "<br/><input style=\"width:75%\" value=\"KMSN MCW ONL PUB ALS J102 GUP BUNTR3 KPHX\" readonly>";
+					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-21-2026
 					break;
 			}
 		break; // End of MSN
@@ -10440,6 +10443,50 @@ KILM RDU BBDOL PAATS4 KPHL
 					result += "<br/>PM<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM PUPPY MEMMS PSB SKILS5 KDCA\" readonly>"; // ZBW CZU TO ZDC
 					result += "<br/>Y5<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM SYR J59 PSB SKILS5 KDCA\" readonly>"; // DC N
 					break;
+				case "ORD": // PVD-ORD // Updated 12-21-2026
+					result += "<!-- Updated 12-21-2026 P -->";
+					result += "<br/><br/><b>Faa Pref Route:</b>";
+					result += "<br/><input style=\"width:75%\" value=\"KPVD PUT CTR CAM Q822 FNT WYNDE3 KORD\" readonly>"; // CDR PJ
+					result += "<br/><br/>North<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPVD PUT CTR CAM PAGER NOVON KENLU NOSIK ZOHAN OBSTR WYNDE3 KORD\" readonly>"; // CDR 3N
+					result += "<br/>South<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPVD PUT BAF Q480 CANDR RAV Q62 WATSN WATSN4 KORD\" readonly>"; // CDR A6
+					result += "<br/><br/><b>Playbooks:</b>";
+					result += "<br/>CAN KENPA WEST 1<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPVD PUT CTR CAM ARNII Q816 GOATR WOZEE KENPA GRB SHIKY FYTTE7 KORD\" readonly>";
+					result += "<br/>CAN KENPA WEST 2<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPVD PUT CTR CAM NOVON KENPA GRB SHIKY FYTTE7 KORD\" readonly>";
+					result += "<br/>CAN KENPA WEST 3<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPVD PUT CTR CAM NOVON SIKBO KENPA GRB SHIKY FYTTE7 KORD\" readonly>";
+					result += "<br/>CAN KENPA WEST 4<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPVD PUT CTR CAM BUGSY RADEN KENPA GRB SHIKY FYTTE7 KORD\" readonly>";
+					result += "<br/>CAN KENPA WEST 5<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPVD PUT CTR CAM ARNII Q816 GOATR WOZEE KENPA GRB SHIKY FYTTE7 KORD\" readonly>";
+					result += "<br/>CAN NOSIK WEST 1<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPVD PUT CTR CAM ARNII Q816 GOATR WOZEE NOSIK ZOHAN GRB SHIKY FYTTE7 KORD\" readonly>";
+					result += "<br/>CAN NOSIK WEST 2<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPVD PUT CTR CAM PAGER NOVON SIKBO NOSIK ZOHAN GRB SHIKY FYTTE7 KORD\" readonly>";
+					result += "<br/>CAN NOSIK WEST 3<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPVD PUT CTR CAM PAGER NOVON KENLU NOSIK ZOHAN GRB SHIKY FYTTE7 KORD\" readonly>";
+					result += "<br/>CAN NOSIK WEST 4<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPVD PUT CTR CAM BUGSY LETAK NOSIK ZOHAN GRB SHIKY FYTTE7 KORD\" readonly>";
+					result += "<br/>LAKE ERIE WEST<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPVD PUT CTR CAM Q822 GONZZ FARGN CHAAP Q436 KAYYS WYNDE3 KORD\" readonly>";
+					result += "<br/>ORD EAST 3<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPVD PUT BAF Q480 CANDR RAV Q62 WATSN WATSN4 KORD\" readonly>";
+					result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 12-21-2026
+					result += "<!-- Verified with ATCSCC on 12-21-2026 -->";
+					result += "<br/>1K<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM ARNII Q816 GOATR WOZEE KENPA OBSTR WYNDE3 KORD\" readonly>"; // CAN KENPA WEST 1
+					result += "<br/>1N<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM ARNII Q816 GOATR WOZEE NOSIK ZOHAN OBSTR WYNDE3 KORD\" readonly>"; // CAN NOSIK WEST 1
+					result += "<br/>2K<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM PAGER NOVON KENPA OBSTR WYNDE3 KORD\" readonly>"; // CAN KENPA WEST 2
+					result += "<br/>2N<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM PAGER NOVON SIKBO NOSIK ZOHAN OBSTR WYNDE3 KORD\" readonly>"; // CAN NOSIK WEST 2
+					result += "<br/>3K<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM PAGER NOVON SIKBO KENPA OBSTR WYNDE3 KORD\" readonly>"; // CAN KENPA WEST 3
+					result += "<br/>3N<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM PAGER NOVON KENLU NOSIK ZOHAN OBSTR WYNDE3 KORD\" readonly>"; // CAN NOSIK WEST 3
+					result += "<br/>4K<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM BUGSY RADEN KENPA OBSTR WYNDE3 KORD\" readonly>"; // CAN KENPA WEST 4
+					result += "<br/>4N<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM BUGSY LETAK NOSIK ZOHAN OBSTR WYNDE3 KORD\" readonly>"; // CAN NOSIK WEST 4
+					result += "<br/>5K<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM ARNII Q816 GOATR WOZEE KENPA OBSTR WYNDE3 KORD\" readonly>"; // CAN KENPA WEST 5
+					result += "<br/>A6<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT BAF Q480 CANDR RAV Q62 WATSN WATSN4 KORD\" readonly>"; // ORD EAST 3
+					result += "<br/>A8<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT BAF Q480 AIR J80 EMPTY J149 FWA WATSN4 KORD\" readonly>";
+					result += "<br/>CJ<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM BUGSY POLTY OXASA SSM GRB SHIKY FYTTE7 KORD\" readonly>";
+					result += "<br/>K1<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM ARNII Q816 GOATR WOZEE KENPA GRB SHIKY FYTTE7 KORD\" readonly>"; // CAN KENPA WEST 1
+					result += "<br/>K2<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM NOVON KENPA GRB SHIKY FYTTE7 KORD\" readonly>"; // CAN KENPA WEST 2
+					result += "<br/>K3<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM NOVON SIKBO KENPA GRB SHIKY FYTTE7 KORD\" readonly>"; // CAN KENPA WEST 3
+					result += "<br/>K4<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM BUGSY RADEN KENPA GRB SHIKY FYTTE7 KORD\" readonly>"; // CAN KENPA WEST 4
+					result += "<br/>K5<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM ARNII Q816 GOATR WOZEE KENPA GRB SHIKY FYTTE7 KORD\" readonly>"; // CAN KENPA WEST 5
+					result += "<br/>N1<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM ARNII Q816 GOATR WOZEE NOSIK ZOHAN GRB SHIKY FYTTE7 KORD\" readonly>"; // CAN NOSIK WEST 1
+					result += "<br/>N2<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM PAGER NOVON SIKBO NOSIK ZOHAN GRB SHIKY FYTTE7 KORD\" readonly>"; // CAN NOSIK WEST 2
+					result += "<br/>N3<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM PAGER NOVON KENLU NOSIK ZOHAN GRB SHIKY FYTTE7 KORD\" readonly>"; // CAN NOSIK WEST 3
+					result += "<br/>N4<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM BUGSY LETAK NOSIK ZOHAN GRB SHIKY FYTTE7 KORD\" readonly>"; // CAN NOSIK WEST 4
+					result += "<br/>PJ<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM Q822 FNT WYNDE3 KORD\" readonly>";
+					result += "<br/>YZ<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPVD PUT CTR CAM Q822 GONZZ FARGN CHAAP Q436 KAYYS WYNDE3 KORD\" readonly>"; // LAKE ERIE WEST
+					break;
 			}
 		break; // End of PVD
 
@@ -11080,6 +11127,11 @@ KILM RDU BBDOL PAATS4 KPHL
 					result += "<br/>L0<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KRSW CSHEL8 LENDS PELCN Y309 FLRDA IDOLS SKARP Q101 KALDA ZJAAY JIIMS4 KPHL\" readonly>";
 					result += "<br/>N2<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KRSW MOOKY PIKKR HILTI DEANR CAMJO Q99 PEETT BBDOL PAATS4 KPHL\" readonly>";
 					result += "<br/>V0<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KRSW CSHEL8 VIYAP Q87 JROSS Q135 RREGG Q117 SAWED Q97 ZJAAY JIIMS4 KPHL\" readonly>";
+					break;
+				case "TPA": // RSW-TPA // Updated 12-21-2026
+					result += "<!-- Updated 12-21-2026 P -->";
+					result += "<br/><br/><b>Diversion Recovery (Avg FL100):</b>";
+					result += "<br/><input style=\"width:75%\" value=\"KRSW CSHEL8 CSHEL DCT BLFRG BLFRG3 KTPA\" readonly>";
 					break;
 			}
 		break; // End of RSW
@@ -12092,16 +12144,17 @@ KILM RDU BBDOL PAATS4 KPHL
 
 		case "SRQ":
 			switch(arvl) {
-				case "CLT": // SRQ-CLT // Updated 02-13-2026
-					result += "<!-- Updated 02-13-2026 P -->";
+				case "CLT": // SRQ-CLT // Updated 12-21-2026
+					result += "<!-- Updated 12-21-2026 P -->";
 					result += "<br/><br/><b>Faa Pref Route:</b>";
 					result += "<br/><input style=\"width:75%\" value=\"KSRQ TIDES1 CAMJO TWINS PONZE BANKR8 KCLT\" readonly>";
-					result += "<br/><br/>East<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KSRQ TIDES1 CAMJO Q99 TEEEM CHECR STOCR7 KCLT\" readonly>";
+					result += "<br/><b>BULLDOG MOA: .. <input style=\"width:24em\" value=\"CAMJO Q99 TEEEM Q75 SHRIL PONZE BANKR8 KCLT\" readonly>";
+					result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KSRQ TIDES1 CAMJO Q99 TEEEM CHECR STOCR7 KCLT\" readonly>";
 					result += "<br/>West<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KSRQ TIDES1 MOMIE BRUTS Q118 JOHNN BESTT JONZE8 KCLT\" readonly>";
-					result += "<br/><br/>East/OW<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KSRQ SRQ6 LAL ORL AR6 HIBAC BAHAA Y289 OGGRE OKNEE MLLET6 KCLT\" readonly>";
-					result += "<br/><br/><b>Non RNAV</b>";
-					result += "<br/><input style=\"width:75%\" value=\"KSRQ SRQ6 LAL CRG SAV FLO RASLN1 KCLT\" readonly>";
-					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 02-13-2026
+					result += "<br/><br/>East/OW<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KSRQ LAL ORL AR6 HIBAC BAHAA Y289 OGGRE OKNEE MLLET6 KCLT\" readonly>";
+					// result += "<br/><br/><b>Non RNAV</b>";
+					// result += "<br/><input style=\"width:75%\" value=\"KSRQ SRQ6 LAL CRG SAV FLO RASLN1 KCLT\" readonly>";
+					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-21-2026
 					break;
 				case "DFW": // SRQ-DFW // Updated 02-13-2026
 					result += "<!-- Updated 02-13-2026 P -->";
@@ -12664,13 +12717,12 @@ KSYR SYR V29 LVZ V613 FJC T221 MAZIE KPHL
 					result += "<br/><input style=\"width:75%\" value=\"KTYS SYI MEM J66 LIT BYP WILBR9 KDFW\" readonly>";
 					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 11-07-2025
 					break;
-				case "MIA": // TYS-MIA // Updated 12-23-2025
-					result += "<!-- Updated 12-23-2025 P -->";
+				case "MIA": // TYS-MIA // Updated 12-21-2026
+					result += "<!-- Updated 12-21-2026 P -->";
 					result += "<br/><br/><b>Faa Pref Route:</b>";
 					result += "<br/><input style=\"width:75%\" value=\"KTYS LORNN THRSR HONID FROGZ5 KMIA\" readonly>";
 					result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KTYS VXV SPA CAE WURFL Q83 JEVED Q97 DEBRL CSTAL3 KMIA\" readonly>";
-					// result += "<br/><br/><b>Non RNAV</b>"; // TODDO
-					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-23-2025
+					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-21-2026
 					break;
 				case "ORD": // TYS-ORD // Updated 12-23-2025
 					result += "<!-- Updated 12-23-2025 P -->";
