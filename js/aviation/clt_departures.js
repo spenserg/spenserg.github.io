@@ -1457,22 +1457,22 @@ clt_departures = function (arvl = "XXX", tail = null, ac_type = null, result = "
 			result += "<br/>ES<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ THRSR HONID BANGZ2 KSRQ\" readonly>";
 			result += "<br/>RP<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT ICONS8 NOOKS RIELE Q103 PUPYY KYYUU LUBBR4 KSRQ\" readonly>";
 			break;
-		case "STL": // CLT-STL // Updated 08-22-2025
-			result += "<!-- Updated 08-22-2025 P -->";
+		case "STL": // CLT-STL // Updated 12-24-2026
+			result += "<!-- Updated 12-24-2026 P -->";
 			result += "<br/><br/><b>Faa Pref Route:</b>";
 			result += "<br/><input style=\"width:75%\" value=\"KCLT BOBZY8 BNA BOOSH3 KSTL\" readonly>"; // CDR RP
-			result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT JOJJO8 DOOGE FLM J24 VHP AARCH2 KSTL\" readonly>";
-			result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ VUZ J41 MEM BOOSH3 KSTL\" readonly>";
+			result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT JOJJO8 JOJJO DOOGE IIU PXV BOOSH3 KSTL\" readonly>"; // CDR JJ
+			result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ VUZ J41 MEM BOOSH3 KSTL\" readonly>"; // Based on CDR ES
 			result += "<br/><br/>North via HVQ<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCLT WEAZL8 CLAWD HVQ VHP AARCH2 KSTL\" readonly>";
-			result += "<br/><br/><b>Non RNAV</b>";
-			result += "<br/><input style=\"width:75%\" value=\"KCLT NALEY FLM VHP KSTL\" readonly>";
-			result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 08-22-2025
-			result += "<!-- Verified with ATCSCC on 08-22-2025 -->";
-			result += "<br/>BE<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT BEAVY9 GANDT DBN MGMRY MEM BOOSH3 KSTL\" readonly>";
-			result += "<br/>ES<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ THRSR GAD MEM BOOSH3 KSTL\" readonly>";
-			result += "<br/>JJ<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT JOJJO8 JOJJO DOOGE IIU PXV BOOSH3 KSTL\" readonly>";
+			// result += "<br/><br/><b>Non RNAV</b>";
+			// result += "<br/><input style=\"width:75%\" value=\"KCLT NALEY FLM VHP KSTL\" readonly>";
+			result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 12-24-2026
+			result += "<!-- Verified with ATCSCC on 12-24-2026 -->";
+			result += "<br/>BE<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT BEAVY9 GANDT DBN MGMRY MEM BOOSH3 KSTL\" readonly>";
+			result += "<br/>ES<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT ESTRR8 IPTAY CHOPZ THRSR GAD MEM BOOSH3 KSTL\" readonly>";
+			result += "<br/>JJ<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT JOJJO8 JOJJO DOOGE IIU PXV BOOSH3 KSTL\" readonly>";
 			result += "<br/>RP<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT BOBZY8 BNA BOOSH3 KSTL\" readonly>";
-			result += "<br/>WE<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT WEAZL8 CLAWD HNN EMPTY J80 VHP AARCH2 KSTL\" readonly>";
+			result += "<br/>WE<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KCLT WEAZL8 CLAWD HNN EMPTY J80 VHP AARCH2 KSTL\" readonly>";
 			break;
 		case "SYR": // CLT-SYR // Updated 09-30-2025
 			result += "<!-- Updated 09-30-2025 P -->";
