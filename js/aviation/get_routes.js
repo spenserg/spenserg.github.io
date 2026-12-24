@@ -561,7 +561,7 @@ get_routes = function(dptr = "XXX", arvl = "XXX", tail = null, ac_type = null, r
 					result += "<br/><input style=\"width:75%\" value=\"KAUS ILEXY4 ZENZI LFK AEX J50 MCB CATLN Q64 SAWED Q108 SIE CAMRN5 KJFK\" readonly>";
 					// as of 2026-12-13 ZHU requests above route
 					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KAUS ILEXY4 ZENZI LFK SUTTN J29 CARIN MEMFS Q29 JHW Q476 WLKES PUCKY1 KJFK\" readonly>"; // CDR 0F
-					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KAUS ILEXY4 ZENZI IAH J2 SJI J2 CEW ALLMA TEEEM Q109 JOHAR RREGG Q117 KALDA Q108 SIE CAMRN5 KJFK\" readonly>";
+					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KAUS ILEXY4 ZENZI IAH J2 CEW ALLMA TEEEM Q109 JOHAR RREGG Q117 KALDA Q108 SIE CAMRN5 KJFK\" readonly>";
 					result += "<br/><br/>North via STL<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KAUS ILEXY4 JAYJO TNV FZT MLC RZC STL VHP RINTE KLYNE Q29 JHW Q476 WLKES PUCKY1 KJFK\" readonly>"; // CDR 3T
 					// result += "<br/><br/>LEV EAST 2: <input style=\"width:75%\" value=\"KAUS SAYBR3 SAYBR ELD MERDN Q184 ARNNY FRDDO NOKIE TWINS PANDY Q109 DFENC SAWED Q108 SIE CAMRN5 KJFK\" readonly>";
 					result += "<br/><br/><b>Playbooks:</b>";
@@ -4909,7 +4909,7 @@ ECP-TEEEM.Q99-POLYY-TUBAS-RDU-WAVES DCA
 					result += "<br/>X6<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KEWR PARKE J6 EYTEE J149 FWA WATSN4 KORD\" readonly>";
 					result += "<br/>ZS<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KEWR GREKI JUDDS CAM NOVON SIKBO NOSIK ZOHAN GRB SHIKY FYTTE7 KORD\" readonly>";
 					break;
-				case "PHX": // DFW-PHX // Updated 10-22-2026
+				case "PHX": // EWR-PHX // Updated 10-22-2026
 					result += "<!-- Updated 10-22-2026 P -->";
 					// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA pref route as of 10-22-2026
 					result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KEWR ZIMMZ Q42 MIKYG Q480 AIR J110 STL BUM ICT LBL FTI ZUN EAGUL6 KPHX\" readonly>"; // Based on CDR 80
@@ -5243,6 +5243,7 @@ KFAR FAR V2 GEP V82 RST V24 LNR V97 JVL ORD
 					result += "<br/><br/><b>Faa Pref Route:</b>";
 					result += "<br/><input style=\"width:75%\" value=\"KFLL FEALX2 ETECK PELCN Y309 FLRDA IDOLS SKARP Q101 KALDA ZJAAY JIIMS4 KPHL\" readonly>"; // CDR X0
 					result += "<br/><br/>Non OW<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KFLL AGERS1 DUCEN Q87 JROSS Q135 RREGG Q117 SAWED Q97 ZJAAY JIIMS4 KPHL\" readonly>"; // CDR A0
+					result += "<br/><b>If red brick, try .. RREGG Q117 KTEEE/280B Q117 SAWED/X Q97 .. <\/b>";
 					result += "<br/>West<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KFLL HROCK2 KPASA Q99 PEETT BBDOL PAATS4 KPHL\" readonly>"; // CDR H0
 					result += "<br/><br/>Full OW<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KFLL FEALX2 ETECK PELCN ROWSY Y494 SILLY LYNUS B24 DASHA JIIMS4 KPHL\" readonly>";
 					result += "<br/><br/>ATL NORTH 1: <input style=\"width:75%\" value=\"KFLL FEALX2 ETECK OZENA ROWSY OTTNG HAAYY WICKE DASHA JIIMS4 KPHL\" readonly>";
@@ -6781,7 +6782,7 @@ KILM RDU BBDOL PAATS4 KPHL
 					result += "<!-- Updated 12-04-2026 P -->";
 					// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 07-01-2025
 					result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KLAS NIITZ4 SSKEE GUP Q162 MIRME MMB PER SGF J98 FAM J78 IIU Q108 SITTR TRUPS6 KDCA\" readonly>";
-					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KLAS GIDGT4 TUKRR DVC J197 HGO J24 MCI  J80 AIR J34 BUCKO FRDMM7 KDCA\" readonly>";
+					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KLAS GIDGT4 TUKRR DVC J197 HGO J24 MCI J80 AIR J34 BUCKO FRDMM7 KDCA\" readonly>";
 					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KLAS NIITZ4 SSKEE GUP J72 ABQ J6 IRW FSM ARG HITMN Q34 SITTR TRUPS6 KDCA\" readonly>"; // Based on CDR BN
 					result += "<br/><br/>North via BAE<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KLAS GIDGT4 VERKN LARVE EKR CYS J148 MCW J16 BAE J34 BUCKO FRDMM7 KDCA\" readonly>";
 					result += "<br/>South via IAH<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KLAS NIITZ4 SSKEE INW J86 IAH J2 CEW ALLMA TEEEM Q109 PANDY SARKY Q113 AARNN WAVES CAPSS4 KDCA\" readonly>"; // CDR CE
@@ -11137,7 +11138,7 @@ KILM RDU BBDOL PAATS4 KPHL
 				case "TPA": // RSW-TPA // Updated 12-21-2026
 					result += "<!-- Updated 12-21-2026 P -->";
 					result += "<br/><br/><b>Diversion Recovery (Avg FL100):</b>";
-					result += "<br/><input style=\"width:75%\" value=\"KRSW CSHEL8 CSHEL DCT BLFRG BLFRG3 KTPA\" readonly>";
+					result += "<br/><input style=\"width:75%\" value=\"KRSW CSHEL8 CSHEL BLFRG BLFRG3 KTPA\" readonly>";
 					break;
 			}
 		break; // End of RSW
@@ -12234,7 +12235,7 @@ KPHL OOD TEBEE HAYDO TRPOD Q409 PUPYY KYYUU LUBBR4 KSRQ
 				case "CLT": // STL-CLT // Updated 12-24-2026
 					result += "<!-- Updated 12-24-2026 P -->";
 					// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 12-24-2026
-					result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KSTL TEDDD5 HILTS PXV SKYWA FILPZ7 KCLT\" readonly>";
+					result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KSTL TEDDD5 HILTS PXV OLSIE SKYWA FILPZ7 KCLT\" readonly>";
 					result += "<br/><b>If Z_FRA error, use .. PXV KI45O SKYWA ..<\/b>";
 					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KSTL JHART7 DOBLR CAROL J134 GBEES FLM TAFTT PARQR7 KCLT\" readonly>";
 					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KSTL DRUSE5 BNA TAZZA FILPZ7 KCLT\" readonly>";
