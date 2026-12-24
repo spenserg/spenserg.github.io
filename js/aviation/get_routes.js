@@ -2674,6 +2674,7 @@ KBWI FOXHL1 RAMAY EKN HNN IIU ENL STL TRTLL6 KORD
 					result += "<!-- Updated 05-07-2026 P -->";
 					result += "<br/><br/><b>Faa Pref Route:</b>";
 					result += "<br/><input style=\"width:75%\" value=\"KCVG CHCLL6 BUSYY PXV J131 LIT FEWWW SEEVR4 KDFW\" readonly>"; // CDR CH
+					result += "<br/><b>Usually sent DCT PXV just after departure<\/b>";
 					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCVG LOVEY8 HELIS STL J8 SGF FSM RRNET SEEVR4 KDFW\" readonly>";
 					result += "<br/><b>For NE Arvl: ..HELIS BUM PER HOFFF VKTRY2 KDFW<\/b>";
 					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KCVG CHCLL6 RAMRD SQS YUYUN BEREE3 KDFW\" readonly>";
