@@ -26,10 +26,8 @@ get_routes = function(dptr = "XXX", arvl = "XXX", tail = null, ac_type = null, r
 					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 05-07-2026
 					break;
 				case "PHL": // ABE-PHL // Updated 05-07-2026
-					result += "<!-- Updated 05-07-2026 P -->";
-					result += "<br/><br/>Div Recovery: <input style=\"width:75%\"; value=\"KABE MAZIE KPHL\" readonly>";
-					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 05-07-2026
-					break;
+					result = ord_departures(arvl, tail, ac_type, result);
+				break;
 			}
 		break; // End of ABE
 
@@ -10774,6 +10772,12 @@ KILM RDU BBDOL PAATS4 KPHL
 					result += "<br/>HK<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KRDU HOOKZ5 DAWTS HINTZ Q172 YUTEE IRQ VXV VOSTK Q118 HEVAN BONNT VEECK5 KORD\" readonly>";
 					result += "<br/>XF<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KRDU OXFRD5 CARML MOL GEFFS J149 ROD WATSN4 KORD\" readonly>";
 					break;
+				case "ORF": // RDU-ORF // Updated 12-24-2026
+					result += "<!-- Updated 12-24-2026 P -->";
+					result += "<br/><br/><b>Div Recovery (Avg FL150):</b>";
+					result += "<br/><input style=\"width:75%\" value=\"KRDU HURIC4 HURIC NUTZE KOHLS1 KORF\" readonly>";
+					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-24-2026
+					break;
 				case "PHL": // RDU-PHL // Updated 02-07-2026
 					result += "<!-- Updated 02-07-2026 P -->";
 					result += "<br/><br/><b>Faa Pref Route (Avg FL250):</b>";
@@ -12226,16 +12230,17 @@ KPHL OOD TEBEE HAYDO TRPOD Q409 PUPYY KYYUU LUBBR4 KSRQ
 
 		case "STL":
 			switch(arvl) {
-				case "CLT": // STL-CLT // Updated 12-27-2025
-					result += "<!-- Updated 12-27-2025 P -->";
-					// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 12-27-2025
-					result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KSTL TEDDD5 HILTS PXV KI45O SKYWA FILPZ7 KCLT\" readonly>";
+				case "CLT": // STL-CLT // Updated 12-24-2026
+					result += "<!-- Updated 12-24-2026 P -->";
+					// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 12-24-2026
+					result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KSTL TEDDD5 HILTS PXV SKYWA FILPZ7 KCLT\" readonly>";
+					result += "<br/><b>If Z_FRA error, use .. PXV KI45O SKYWA ..<\/b>";
 					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KSTL JHART7 DOBLR CAROL J134 GBEES FLM TAFTT PARQR7 KCLT\" readonly>";
 					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KSTL DRUSE5 BNA TAZZA FILPZ7 KCLT\" readonly>";
 					result += "<br/><br/>SW Arvl<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KSTL CHUUC6 MYERZ MEMFS Q116 VLKNN THRSR BESTT JONZE8 KCLT\" readonly>";
-					result += "<br/><br/><b>Non RNAV</b>";
-					result += "<br/><input style=\"width:75%\" value=\"KSTL PLESS5 BNA VXV LIINN1 KCLT\" readonly>";
-					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-27-2025
+					// result += "<br/><br/><b>Non RNAV</b>";
+					// result += "<br/><input style=\"width:75%\" value=\"KSTL PLESS5 BNA VXV LIINN1 KCLT\" readonly>";
+					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-24-2026
 					break;
 				case "DCA": // STL-DCA // Updated 09-27-2026
 					result += "<!-- Updated 09-27-2026 P -->";
