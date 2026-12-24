@@ -7116,6 +7116,14 @@ KILM RDU BBDOL PAATS4 KPHL
 					result += "<br/><input style=\"width:75%\" value=\"KLEX HMV LIINN1 KCLT\" readonly>";
 					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 01-31-2026
 					break;
+				case "DFW": // LEX-DFW // Updated 12-24-2026
+					result += "<!-- Updated 12-24-2026 P -->";
+					// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 12-24-2026
+					result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KLEX CLEGG IIU BWG SOPIE Q68 LITTR FEWWW SEEVR4 KDFW\" readonly>";
+					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KLEX CLEGG IIU J78 FAM RZC FSM RRNET SEEVR4 KDFW\" readonly>";
+					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KLEX CLEGG IIU Q139 HITMN SQS YUYUN BEREE3 KDFW\" readonly>";
+					// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 12-24-2026
+					break;
 			}
 		break; // End of LEX
 
