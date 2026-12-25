@@ -688,7 +688,7 @@ phx_departures = function (arvl = "XXX", tail = null, ac_type = null, result = "
 		case "MSP": // PHX-MSP // Updated 03-24-2026
 			result += "<!-- Updated 03-24-2026 P -->";
 			// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA pref route as of 01-28-2026
-			result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KPHX MRBIL1 JARPA RSK PUB LBF ONL J114 FSD SSWAN TORGY4 KMSP\" readonly>";
+			result += "<br/><br/>NRP: <input style=\"width:75%\" value=\"KPHX MRBIL1 JARPA RSK BRK LBF ONL J114 FSD SSWAN TORGY4 KMSP\" readonly>";
 			result += "<br/><br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KPHX FORPE1 ABQ J18 GCK HYS OVR ROKKK NITZR4 KMSP\" readonly>";
 			result += "<br/><br/>North via SLC<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KPHX QUAKY1 GCN BCE J11 TCH J713 BPI Q120 UFFDA TORGY4 KMSP\" readonly>";
 			result += "<br/><br/>South via ELP<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KPHX ECLPS1 PHASE EWM J66 ABI ADM TUL J25 DSM RRAZZ NITZR4 KMSP\" readonly>";
