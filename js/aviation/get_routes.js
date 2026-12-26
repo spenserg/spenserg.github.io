@@ -7216,18 +7216,17 @@ KILM RDU BBDOL PAATS4 KPHL
 					result += "<br/>PT<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KLGA COATE Q436 MTCAF STUBN BENEE KBUF\" readonly>";
 					result += "<br/>SR<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KLGA COATE LAAYK STUBN BENEE KBUF\" readonly>";
 					break;
-				case "CLT": // LGA-CLT // Updated 10-24-2025
-					result += "<!-- Updated 10-24-2025 -->";
+				case "CLT": // LGA-CLT // Updated 12-26-2026
+					result += "<!-- Updated 12-26-2026 P -->";
 					result += "<br/><br/><b>Faa Pref Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"KLGA BIGGY Q75 GVE AIROW CHSLY9 KCLT\" readonly>";
+					result += "<br/><input style=\"width:75%\" value=\"KLGA BIGGY Q75 GVE AIROW CHSLY9 KCLT\" readonly>"; // CDR PH
 					result += "<br/><br/>East<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KLGA WHITE Q409 OKNEE MLLET6 KCLT\" readonly>"; // CDR KA
-					result += "<br/>West<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KLGA ZIMMZ Q42 MIKYG Q480 AIR HVQ LNDIZ PARQR7 KCLT\" readonly>"; // CDR 80
-					result += "<br/><b>East/West Rte: KLGA WHITE Q409 CRPLR COUPN CHSLY9 KCLT<\/b>";
+					result += "<br/>West<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KLGA WHITE Q409 CRPLR COUPN CHSLY9 KCLT\" readonly>"; // Based on CDR 80
 					result += "<br/><br/>Full OW<span style=\"color:red\"> (Coord Req)</span>: <input style=\"width:75%\" value=\"KLGA JFK SHIPP Y488 STERN Y493 TUBBS DIZNY Y436 PITRW STOCR7 KCLT\" readonly>";
-					result += "<br/><br/><b>Non RNAV</b>";
-					result += "<br/><input style=\"width:75%\" value=\"KLGA LANNA J48 MOL LYH MAJIC1 KCLT\" readonly>";
-					result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 10-24-2025
-					result += "<!-- Verified with ATCSCC on 10-24-2025 -->";
+					// result += "<br/><br/><b>Non RNAV</b>";
+					// result += "<br/><input style=\"width:75%\" value=\"KLGA LANNA J48 MOL LYH MAJIC1 KCLT\" readonly>";
+					result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 12-26-2026
+					result += "<!-- Verified with ATCSCC on 12-26-2026 -->";
 					result += "<br/>48<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KLGA LANNA J48 MOL AIROW CHSLY9 KCLT\" readonly>";
 					result += "<br/>60<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KLGA NEWEL J60 DJB Q147 HVQ LNDIZ PARQR7 KCLT\" readonly>";
 					result += "<br/>80<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KLGA ZIMMZ Q42 MIKYG Q480 AIR HVQ LNDIZ PARQR7 KCLT\" readonly>";
