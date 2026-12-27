@@ -987,6 +987,8 @@ function cdrdoc_parse (text = "") {
 	var star_apts = [];
 	var cdr_combos = {};
 
+	var skip_adnl = ["ACY","AFW","CPR","DAL","HOU","MDW","SWF"];
+
 	while(null != (z = reg_tmp.exec(text))) {
 		/* 
 		* 1 - Dptr (3 letters)
@@ -997,7 +999,7 @@ function cdrdoc_parse (text = "") {
 		* 6 - Full route string
 		* 7 - Coord Rqd (Y/N)
 		*/
-		if (is_authorized(z[1]) && is_authorized(z[2])) {
+		if (is_authorized(z[1]) && is_authorized(z[2]) && !skip_adnl.includes(z[1]) && !skip_adnl.includes(z[2])) {
 			// cdr return list
 			var cdr_root_name = z[1] + z[2];
 			if (cdr_combos[cdr_root_name] == null) {
@@ -1057,7 +1059,7 @@ function cdrdoc_parse (text = "") {
 	Object.keys(cdr_combos).forEach(function(key, val){
 	    result += '\n\t\tcase "' + key + '": return {';
 		for (let i = 0; i < cdr_combos[key].length; i++) {
-			result += '\n\t\t\t"' + cdr_combos[key][i][3] + '" : "' + cdr_combos[key][i][6] + '"';
+			result += '\n\t\t\t"' + cdr_combos[key][i][3] + '" : "' + ((cdr_combos[key][i][3].localeCompare("Y") == 0) ? 1 : 0) + cdr_combos[key][i][6] + '"';
 			if (i < (cdr_combos[key].length - 1)) { result += ', '; }
 		}
 		result += '\n\t\t}; break;';
