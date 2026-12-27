@@ -972,7 +972,7 @@ function clear_input (type = -1) {
 }
 
 function cdrdoc_parse (text = "") {
-	var result = '<br/><textarea rows="8" cols="80">';
+	var result = '<br/><textarea rows="8" cols="80"><b>SIDs<\/b><br/>';
 	/*
 	var result_str = 'get_computed_cdrs = function(dptr = \"XXX\", arvl = \"YYY\") {\n' +
 		'\tdptr = ((dptr.length == 4) ? (dptr.substr(1, 4)) : dptr);\n' +
@@ -985,6 +985,7 @@ function cdrdoc_parse (text = "") {
 	var tmp_stars = {};
 	var sid_apts = [];
 	var star_apts = [];
+	var cdr_combos = {};
 
 	while(null != (z = reg_tmp.exec(text))) {
 		/* 
@@ -996,24 +997,32 @@ function cdrdoc_parse (text = "") {
 		* 6 - Full route string
 		* 7 - Coord Rqd (Y/N)
 		*/
-		var route_pieces = z[6].replace((z[4] + " "),"").replace((" " + z[5]),"").split(" ");
-		if (route_pieces.length > 2) {
-			// var d_split = /([^/d/s]+\d+)/g;
-			if (/[^\d\s]+\d+/.test(route_pieces[0])) {
-				if (tmp_sids[z[1]] == null) {
-					tmp_sids[z[1]] = [];
-					sid_apts.push(z[1]);
-				}
-				tmp_sids[z[1]].push(route_pieces[0]);
+		if (is_authorized(z[1]) && is_authorized(z[2])) {
+			// cdr return list
+			var cdr_root_name = z[1] + z[2];
+			if (cdr_combos[cdr_root_name] == null) {
+				cdr_combos[cdr_root_name] = [];
 			}
-			if (/[^\d\s]+\d+/.test(route_pieces[route_pieces.length - 1])) {
-				if (tmp_stars[z[2]] == null) {
-					tmp_stars[z[2]] = [];
-					star_apts.push(z[2]);
+			cdr_combos[cdr_root_name].push(z);
+
+			// grab sids/stars
+			var route_pieces = z[6].replace((z[4] + " "),"").replace((" " + z[5]),"").split(" ");
+			if (route_pieces.length > 2) {
+				if (/[^\d\s]+\d+/.test(route_pieces[0])) {
+					if (tmp_sids[z[1]] == null) {
+						tmp_sids[z[1]] = [];
+						sid_apts.push(z[1]);
+					}
+					tmp_sids[z[1]].push(route_pieces[0]);
 				}
-				tmp_stars[z[2]].push(route_pieces[route_pieces.length - 1]);
+				if (/[^\d\s]+\d+/.test(route_pieces[route_pieces.length - 1])) {
+					if (tmp_stars[z[2]] == null) {
+						tmp_stars[z[2]] = [];
+						star_apts.push(z[2]);
+					}
+					tmp_stars[z[2]].push(route_pieces[route_pieces.length - 1]);
+				}
 			}
-			// result += route_pieces[0] + "\t" + route_pieces[route_pieces.length - 1] + "\n";
 		}
 	}
 	sid_apts.sort();
@@ -1024,7 +1033,7 @@ function cdrdoc_parse (text = "") {
 		tmp_sids[sid_apts[i]].sort();
 		result += tmp_sids[sid_apts[i]].join('","') + '"];\n\t\t\tbreak;\n';
 	}
-	result += '</textarea><br/><br/><textarea rows="8" cols="80">';
+	result += '</textarea><br/><br/><b>STARs<\/b><br/><textarea rows="8" cols="80">';
 
 	star_apts.sort();
 	for (let i = 0; i < star_apts.length; i++) {
@@ -1034,6 +1043,25 @@ function cdrdoc_parse (text = "") {
 		tmp_stars[star_apts[i]].sort();
 		result += tmp_stars[star_apts[i]].join('","') + '"];\n\t\t\tbreak;\n';
 	}
+
+	result += '</textarea><br/><br/><b>CDRs<\/b><br/><textarea rows="8" cols="80">';
+		/* 
+		* 1 - Dptr (3 letters)
+		* 2 - Arvl (3 letters)
+		* 3 - CDR name (2 letters)
+		* 4 - Dptr (4 letters)
+		* 5 - Arvl (4 letters)
+		* 6 - Full route string
+		* 7 - Coord Rqd (Y/N)
+		*/
+	Object.keys(cdr_combos).forEach(function(key, val){
+	    result += '\n\t\tcase "' + key + '": return {';
+		for (let i = 0; i < cdr_combos[key].length; i++) {
+			result += '\n\t\t\t"' + cdr_combos[key][i][3] + '" : "' + cdr_combos[key][i][6] + '"';
+			if (i < (cdr_combos[key].length - 1)) { result += ', '; }
+		}
+		result += '\n\t\t}; break;';
+	});
 	return result + '</textarea><br/><br/>';
 }
 
