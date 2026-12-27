@@ -718,6 +718,9 @@ airport_extra = function (dptr = "XXX", arvl = "XXX", tail = null, ac_type = nul
 		case "PLS":
 			result += "<br/>Best alt is SDQ/MDSD then STI/MDST";
 			break;
+		case "POS":
+			result += "<br/>Best alt is BGI/TBPB, 24 Hr Customs";
+			break;
 		case "PUJ":
 			result += "<br/>Best alt is SDQ/MDSD then STI/MDST";
 			break;
