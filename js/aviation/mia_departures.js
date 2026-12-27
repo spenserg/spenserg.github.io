@@ -1265,6 +1265,19 @@ MIA.HURCN1.SMELZ.Q116.JAWJA.DCT.CABLO.DCT.MEI.DCT.LIT.DCT.RZC.DCT.XNA
 			result += "<br/>M0<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KMIA MAYNR3 FUNDI UM335 ALVEK UM328 RAKEL MNMG\" readonly>";
 			result += "<br/>W3<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KMIA GWAVA2 URSUS UL780 TASNO SELEK UM328 RAKEL MNMG\" readonly>";
 			break;
+		case "POS": // MIA-POS // Updated 12-27-2026
+			result += "<!-- Updated 12-27-2026 P -->";
+			result += "<br/><br/><b>Standard Route:</b>";
+			result += "<br/><input style=\"width:75%\" value=\"KMIA KLADA2 BITAC Y290 HAGIT Y421 HARBG L452 ANADA UG449 POS TTPP\" readonly>"; // Based on CDR KK
+			result += "<br/><br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMIA GWAVA2 URSUS UP406 SIA UA511 GUTIM UL337 POS TTPP\" readonly>";
+			result += "<br/><br/><b>CDRS</b>"; // Verified with ATCSCC on 12-27-2026
+			result += "<!-- Verified with ATCSCC on 12-27-2026 -->";
+			result += "<br/>GG<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KMIA GWAVA2 GWAVA GLAMS KFFER HAGIT Y421 MEEGL L466 GEECE TTPP\" readonly>";
+			result += "<br/>KK<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KMIA KLADA2 BITAC Y290 HAGIT Y421 MEEGL L466 GEECE TTPP\" readonly>";
+			result += "<br/>MM<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KMIA MAYNR3 MAYNR GLAMS KFFER HAGIT Y421 MEEGL L466 GEECE TTPP\" readonly>";
+			result += "<br/>W4<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KMIA GWAVA2 URSUS UP406 BILSI UL795 LORBA UCJ UM348 OTOSI UL218 PAP UL577 CDO LRN UL343 SATOE L343 ANADA G449 POS TTPP\" readonly>";
+			result += "<br/>ZZ<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KMIA FOLZZ3 ZFP SUMAC Y421 MEEGL L466 GEECE TTPP\" readonly>";
+			break;
 		case "PUJ": // MIA-PUJ // Updated 02-06-2026
 			result += "<!-- Updated 02-06-2026 P -->";
 			result += "<br/><br/><b>Standard Route:</b>";
