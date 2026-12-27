@@ -42,9 +42,9 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 				case "MIA":  // AUA-MIA // Updated 08-16-2026
 					result += "<!-- Updated 08-16-2026 P -->";
 					result += "<br/><br/><b>Standard Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"TNCA VIXOL1F VIXOL UL468 PIGBI UA315 SAVAR JOSES Y586 MADIZ VIICE2\" readonly>";
-					result += "<br/><br/>East via JOSES<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"TNCA KISAS1F KISAS UL468 PIGBI UA315 SAVAR DCT JOSES Y586 MADIZ VIICE2 KMIA\" readonly>";
-					result += "<br/>West over Cuba<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"TNCA DIBOK1F DIBOK UL795 ALTIB UM779 ZEUSS VIICE2 KMIA\" readonly>";
+					result += "<br/><input style=\"width:75%\" value=\"TNCA KISAS UL468 PIGBI UA315 SAVAR JOSES Y586 MADIZ VIICE2 KMIA\" readonly>";
+					result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"TNCA DUSAN UL450 KEBAL SGO UW39 MALVN Y261 MADIZ VIICE2 KMIA\" readonly>";
+					result += "<br/>West over Cuba<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"TNCA DIBOK UL795 ALTIB UM779 ZEUSS VIICE2 KMIA\" readonly>";
 					break;
 				case "ORD": // AUA-ORD // Updated 01-01-1965
 					result += "<br/><br/><b>Standard Route:</b>";
@@ -351,9 +351,11 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 
 		case "FDF": // Fort-de-france/AIME CESAIRE
 			switch (arvl) {
-				case "MIA": // FDF-MIA // Updated 01-01-1965
+				case "MIA": // FDF-MIA // Updated 12-27-2026
+					result += "<!-- Updated 12-27-2026 P -->";
 					result += "<br/><br/><b>Standard Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"\" readonly>"; // TODO
+					result += "<br/><input style=\"width:75%\" value=\"TFFF EMOLA A555 DUNTA UA555 ILURI Y185 ACONY Y308 FEKKO Y308 MADIZ VIICE2 KMIA\" readonly>";
+					result += "<br/><br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"TFFF EMOLA2R EMOLA A555 COY RTE4 BQN katok UM348 ALBBE Y353 KNSLY M348 MEDKO UM348 OTOSI UL218 MIROM UZ539 ZEUSS VIICE2 KMIA\" readonly>";
 					break;
 			}
 		break; // End of FDF
@@ -794,6 +796,14 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 
 		case "PUJ": // Punta Cana/PUNTA CANA INTL
 			switch (arvl) {
+				case "BOS": // PUJ-BOS // Updated 12-27-2026
+					result += "<!-- Updated 12-27-2026 P -->";
+					result += "<br/><br/><b>Standard Route:</b>";
+					result += "<br/><input style=\"width:75%\" value=\"MDPC ASIVO L453 SAUCR Y485 YAALE Y495 OWENZ SHERL ORCHA ROBUC ROBUC3 KBOS\" readonly>";
+					result += "<br/><br/>East/L459<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MDPC CHUMA3Y CHUMA Y315 KEEKA L459 SAVIK Y486 JFK ROBUC3 KBOS\" readonly>";
+					result += "<br/>West/L454<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MDPC PNA Y315 DOZGO DONQU L454 OKONU WEBBB KENDA FERNZ OOSHN5 KBOS\" readonly>";
+					result += "<br/><br/>West via ZFP<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MDPC MALVN Y396 RUMFO Y441 ZQA BR65V ZFP WOLFO AR18 FLRDA ECG JAMIE Q133 JFK ROBUC3 KBOS\" readonly>";
+					break;
 				case "DFW": // PUJ-DFW // Updated 01-01-1965
 					result += "<!-- Updated 01-01-1965 -->";
 					break;
@@ -803,6 +813,13 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 					result += "<br/><br/>East/L459<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MDPC CHUMA Y315 KEEKA L459 SAVIK Y486 MOUGH Y495 CAMRN CAMRN5 KJFK\" readonly>";
 					result += "<br/>West/L453<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MDPC PIXAR UW10 ASIVO L453 CERDA Y439 SLUKA L452 OXANA AR8 ECG KALDA Q108 SIE CAMRN5 KJFK\" readonly>";
 					result += "<br/><br/>West via ZFP<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MDPC MALVN Y396 RUMFO Y441 ZQA BR65V ZFP WOLFO AR18 FLRDA SAGGY CHIEZ Q161 KALDA Q108 SIE CAMRN5 KJFK\" readonly>";
+					break;
+				case "ORD": // PUJ-ORD // Updated 12-27-2026
+					result += "<!-- Updated 12-27-2026 P -->";
+					result += "<br/><br/><b>Standard Route:</b>";
+					result += "<br/><input style=\"width:75%\" value=\"MDPC ASIVO L453 MACKI L452 HAGIT L450 COUKY G504 IORIO L451 JAINS Y436 DEDDY QUIWE Q93 HEVAN BONNT VEECK5 KORD\" readonly>";
+					result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MDPC ASIVO L453 CERDA Y439 SLUKA L452 OXANA AR8 ECG KELLE MOL GEFFS J149 ROD WATSN4 KORD\" readonly>";
+					result += "<br/>West<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MDPC BIBOK SGO MALVN Y396 BITAC ZBV OCTAL Q110 SHEEK Q118 HEVAN BONNT VEECK5 KORD\" readonly>";
 					break;
 				case "PHL": // PUJ-PHL // Updated 11-28-2026
 					result += "<!-- Updated 11-28-2026 P -->";
