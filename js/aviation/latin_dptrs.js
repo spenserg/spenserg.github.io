@@ -775,6 +775,11 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 				case "DFW": // POS-DFW // Updated 01-01-1965
 					result += "<!-- Updated 01-01-1965 -->";
 					break;
+				case "MIA":  // POS-MIA // Updated 12-27-2026
+					result += "<!-- Updated 12-27-2026 P -->";
+					result += "<br/><br/><b>Standard Route:</b>";
+					result += "<br/><input style=\"width:75%\" value=\"TTPP PERRY UG449 ANADA L452 HARBG Y330 FODED Y308 MADIZ VIICE2 KMIA\" readonly>";
+					break;
 			}
 		break; // End of POS
 
