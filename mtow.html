@@ -183,7 +183,7 @@ electronic_turnover_parse = function (input = null) {
 		} else {
 			var today = new Date();
 			var cur_hour = today.getHours();
-			desk_info[2] = ((cur_hour > 12 && cur_hour < 22) ? "PM" : (cur_hour > 4 && cur_hour < 1) ? "AM" : "MID");
+			desk_info[2] = ((cur_hour > 12 && cur_hour < 22) ? "PM" : (cur_hour > 4 && cur_hour < 1) ? "AM" : "MD");
 		}
 	}
 	return get_turnover(desk_info[1], desk_info[2]);
