@@ -179,7 +179,7 @@ compute = function(str_override = "") {
 			ac_type = ((tmp_tmp_act == null) ? "321R" : tmp_tmp_act)
 		}
 
-		output = "MTOW SPREAD: ";
+		output = "&nbsp;&nbsp;MTOW SPREAD: ";
 		var reg_ci = /C\sI\:(\d+)[^\d]/g;
 		if (mlwa < mlwb) {
 			output += '<span style="color:';
@@ -281,8 +281,7 @@ compute = function(str_override = "") {
 
 /* LEFT BOX */
 
-		// output = '<div class="container text-left" style="margin:0;padding:5"><div class="row"><div class="col-6">' + 
-		output = '<div style="margin:0;padding:5">' + result[3] + '&nbsp;&nbsp;&nbsp;' +
+		output = '<div style="display:inline;margin:0;padding:5;padding-left:8">' + result[3] + '&nbsp;&nbsp;&nbsp;' +
 			(is_domestic(result[1], false) ? ('<span style="cursor:pointer" onclick="$(\'#dom_fir\').toggle()">' + result[1] + '</span><span id="dom_fir" style="display:none">&nbsp;&nbsp;(' + get_fir(result[1]) + ")</span>") : (convert_iata(result[1]) + '&nbsp;/&nbsp;' + convert_icao(result[1]))) +
 			'&nbsp;&nbsp;&nbsp;' + result[5] + '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;' +  
 			((result[4].localeCompare("000000") == 0) ? ('&nbsp;&nbsp;<b style="color:red">No Capt Assigned<\/b>') : result[4]) + "<br/>" + output;
@@ -298,7 +297,7 @@ compute = function(str_override = "") {
 		}
 
 		// Approach Category
-		output += "<br/>" + ac_type + "&nbsp;&nbsp;&nbsp;CAT ";
+		output += "<br/>&nbsp;&nbsp;" + ac_type + "&nbsp;&nbsp;&nbsp;CAT ";
 		if (["319S", "H319", "319W", "A320", "H205", "B772"].includes(ac_type)) {
 			// Cat C
 			output += "C"; // 121-141 Kts
@@ -320,7 +319,7 @@ compute = function(str_override = "") {
 			output += "&nbsp;&nbsp;<b style='color:orange'>50NM OW before Oasis<\/b>";
 		}
 		// Cost Index
-		output += "<br/>&nbsp;ci: ";
+		output += "<br/>&nbsp;&nbsp;ci: ";
 		if (["319S", "H319", "319W", "A320", "H205", "738M", "738K", "738R", "321T", "A321", "321E", "321K", "321R", "321N", "321X"].includes(ac_type)) {
 			// Narrow Body
 			output += narrow_ci_min + " - " + narrow_ci_max + " (lower/slower/lighter)";
