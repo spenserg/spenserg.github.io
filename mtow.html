@@ -1171,10 +1171,41 @@ check_page_for_errors = function (text = "") {
 						} else {
 							if (super_tmp_obj[tmp_pieces[j]] != null) {
 								var skip_error = false;
-								if (tmp_pieces[j] == "J60") {
-									if (tmp_xee[2].includes(" J60 DJB CPONE JOT J60 ")) { skip_error = true; }
+
+								// Skip ok redundancies
+								switch(tmp_pieces[j]) {
+									case "J2":
+										if (tmp_xee[2].includes(" J2 ELP J50 CEW J2 ")) { skip_error = true; }
+										if (tmp_xee[2].includes(" J2 FST J86 IAH J2 ")) { skip_error = true; }
+										if (tmp_xee[2].includes(" J2 GBN J50 ELP J2 ")) { skip_error = true; }
+										if (tmp_xee[2].includes(" J2 IAH J86 JCT J2 ")) { skip_error = true; }
+										if (tmp_xee[2].includes(" J2 LSU ROKIT CLL Q4 ELP J2 ")) { skip_error = true; }
+										break;
+									case "J4":
+										if (tmp_xee[2].includes(" J4 EWM J66 ABI J4 ")) { skip_error = true; }
+										if (tmp_xee[2].includes(" J4 ABI EWM J4 ")) { skip_error = true; }
+										if (tmp_xee[2].includes(" J4 FUZ J42 ABI J66 EWM J4 ")) { skip_error = true; }
+										break;
+									case "J20":
+										if (tmp_xee[2].includes(" J20 MMB LAA J52 OCS J20 ")) { skip_error = true; }
+										break;
+									case "J34":
+										if (tmp_xee[2].includes(" J34 BAE ZIINE Q186 WOOST J34 ")) { skip_error = true; }
+										break;
+									case "J58":
+										if (tmp_xee[2].includes(" J58 TURNN ADUKE J58 ")) { skip_error = true; }
+										break;
+									case "J60":
+										if (tmp_xee[2].includes(" J60 DJB CPONE JOT J60 ")) { skip_error = true; }
+										break;
+									case "J66":
+										if (tmp_xee[2].includes(" J66 BYP ABI J66 ")) { skip_error = true; }
+										break;
+									case "J96":
+										if (tmp_xee[2].includes(" J96 GCK CIM J96 ")) { skip_error = true; }
+										break;
 								}
-	
+
 								if (!skip_error) {
 									if (errors['repeated_token' + ((tmp_xee[0].includes('cdr_input')) ? '_cdr' : '')][tmp_pieces[j]] == null) {
 										errors['repeated_token' + ((tmp_xee[0].includes('cdr_input')) ? '_cdr' : '')][tmp_pieces[j]] = [];
