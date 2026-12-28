@@ -1256,6 +1256,12 @@ MIA.HURCN1.SMELZ.Q116.JAWJA.DCT.CABLO.DCT.MEI.DCT.LIT.DCT.RZC.DCT.XNA
 			result += "<br/>W0<span style=\"color:green\"> (Ok to File)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KMIA GWAVA2 URSUS UL780 UGUPI SEGU\" readonly>";
 			result += "<br/>Z2<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KMIA FOLZZ3 ZFP URSUS UL780 UGUPI SEGU\" readonly>";
 			break;
+		case "KIN": // MIA-KIN // Updated 12-28-2026
+			result += "<!-- Updated 12-28-2026 P -->";
+			result += "<br/><br/><b>Standard Route:</b>";
+			result += "<br/><input style=\"width:75%\" value=\"KMIA GWAVA2 URSUS UP406 BILSI UL795 LENAX UL417 NEFTU UP525 EMABU UA301 IMADI A301 SAVEM MKJP\" readonly>";
+			result += "<br/><br/>West/Cuba Avoid<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KMIA KLADA2 JAGOR Y398 JOSES Q301 GOVEV UM594 KEBET UG633 MLY MKJP\" readonly>";
+			break;
 		case "MGA": // MIA-MGA // Updated 11-28-2026
 			result += "<!-- Updated 11-28-2026 P -->";
 			result += "<br/><br/><b>Standard Route:</b>";
