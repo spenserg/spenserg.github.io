@@ -1174,6 +1174,9 @@ check_page_for_errors = function (text = "") {
 
 								// Skip ok redundancies
 								switch(tmp_pieces[j]) {
+									case "V12":
+										if (tmp_xee[2].includes(" V12 BOYER HAR V12 ")) { skip_error = true; }
+										break;
 									case "J2":
 										if (tmp_xee[2].includes(" J2 ELP J50 CEW J2 ")) { skip_error = true; }
 										if (tmp_xee[2].includes(" J2 FST J86 IAH J2 ")) { skip_error = true; }
@@ -1183,26 +1186,40 @@ check_page_for_errors = function (text = "") {
 										break;
 									case "J4":
 										if (tmp_xee[2].includes(" J4 EWM J66 ABI J4 ")) { skip_error = true; }
-										if (tmp_xee[2].includes(" J4 ABI EWM J4 ")) { skip_error = true; }
-										if (tmp_xee[2].includes(" J4 FUZ J42 ABI J66 EWM J4 ")) { skip_error = true; }
+										if (tmp_xee[2].includes(" J4 ABI J66 EWM J4 ")) { skip_error = true; }
+										if (tmp_xee[2].includes(" J4 SSO J50 TFD J212 BXK J4 ")) { skip_error = true; }
+										if (tmp_xee[2].includes(" J4 BXK J212 TFD J50 SSO J4 ")) { skip_error = true; }
+										break;
+									case "J6":
+										if (tmp_xee[2].includes(" J6 HVQ ")) { skip_error = true; }
 										break;
 									case "J20":
 										if (tmp_xee[2].includes(" J20 MMB LAA J52 OCS J20 ")) { skip_error = true; }
+										if (tmp_xee[2].includes(" J20 LAA MMB J98 IRW J20 ")) { skip_error = true; }
 										break;
 									case "J34":
 										if (tmp_xee[2].includes(" J34 BAE ZIINE Q186 WOOST J34 ")) { skip_error = true; }
 										break;
 									case "J58":
 										if (tmp_xee[2].includes(" J58 TURNN ADUKE J58 ")) { skip_error = true; }
+										if (tmp_xee[2].includes(" J58 FTI TCC FUZ J58 ")) { skip_error = true; }
 										break;
 									case "J60":
 										if (tmp_xee[2].includes(" J60 DJB CPONE JOT J60 ")) { skip_error = true; }
+										if (tmp_xee[2].includes(" J60 DANNR RAV Q62 WATSN JOT J60 ")) { skip_error = true; }
+										break;
+									case "J64":
+										if (tmp_xee[2].includes(" J64 FWA ") && (tmp_xee[2].includes(" HLC J64 ") || tmp_xee[2].includes(" RSK J64 "))) { skip_error = true; }
 										break;
 									case "J66":
 										if (tmp_xee[2].includes(" J66 BYP ABI J66 ")) { skip_error = true; }
 										break;
 									case "J96":
 										if (tmp_xee[2].includes(" J96 GCK CIM J96 ")) { skip_error = true; }
+										break;
+									case "J110":
+										if (tmp_xee[2].includes(" J110 AIR ")) { skip_error = true; }
+										if (tmp_xee[2].includes(" J110 FLIRT ")) { skip_error = true; }
 										break;
 								}
 
@@ -1310,7 +1327,11 @@ function format_laws (fkeystxt = "") {
 		'</textarea>';
 }
 
-function remove_common_cdr_redundancies(result = "") {
+remove_common_cdr_redundancies = function(result = "") {
+	// Missing J routes
+	result = result.replaceAll("IRW PNH J6", "IRW J6"); // J6
+	result = result.replaceAll("ABI EWM", "ABI J66 EWM"); // J66
+	
 	// J routes
 	result = result.replaceAll("TUS J2 ELP J2 FST", "TUS J2 FST"); // J2
 	result = result.replaceAll("CRUSR J6 PNH J6 EED", "CRUSR J6 EED"); // J6
@@ -1329,10 +1350,12 @@ function remove_common_cdr_redundancies(result = "") {
 	result = result.replaceAll("BAE J70 GEP J70 ABR", "BAE J70 ABR"); // J70
 	result = result.replaceAll("BAE J70 GEP J70 MLP", "BAE J70 MLP"); // J70
 	result = result.replaceAll("ABQ J72 TXO J72 SPS", "ABQ J72 SPS"); // J72
+	result = result.replaceAll("GUP J72 ABQ J72 TXO", "GUP J72 TXO"); // J72
 	result = result.replaceAll("FAM J78 PNH J78 PKE", "FAM J78 PKE"); // J78
 	result = result.replaceAll("FAM J78 PXV J78 IIU", "FAM J78 IIU"); // J78
 	result = result.replaceAll("PKE J78 DRK J78 ABQ", "PKE J78 ABQ"); // J78
 	result = result.replaceAll("MCI J80 SPI J80 VHP", "MCI J80 VHP"); // J80
+	result = result.replaceAll("AIR J80 HLC J80 FQF", "AIR J80 FQF"); // J80
 	result = result.replaceAll("DBQ J94 OBK J94 FNT", "DBQ J94 FNT"); // J94
 	result = result.replaceAll("DBQ J94 OBK J94 PMM", "DBQ J94 PMM"); // J94
 	result = result.replaceAll("AIR J110 STL J110 RSK", "AIR J110 RSK"); // J110
@@ -1345,10 +1368,13 @@ function remove_common_cdr_redundancies(result = "") {
 	result = result.replaceAll("SJI Q56 CATLN Q56 KELLN", "SJI Q56 KELLN"); // Q56
 	result = result.replaceAll("SJI Q56 CATLN Q56 KIWII", "SJI Q56 KIWII"); // Q56
 	result = result.replaceAll("GSO Q75 SLOJO Q75 TEEEM", "GSO Q75 TEEEM"); // Q75
+	result = result.replaceAll("GSO Q75 SLOJO Q75 ENEME", "GSO Q75 ENEME"); // Q75
+	result = result.replaceAll("CRPLR Q85 MOXXY Q85 KAATT", "CRPLR Q85 KAATT"); // Q85
 	result = result.replaceAll("BLAAN Q99 POLYY Q99 OGRAE", "BLAAN Q99 OGRAE"); // Q99
 	result = result.replaceAll("KPASA Q99 CAMJO Q99 OGRAE", "KPASA Q99 OGRAE"); // Q99
 	result = result.replaceAll("KPASA Q99 CAMJO Q99 BLAAN", "KPASA Q99 BLAAN"); // Q99
 	result = result.replaceAll("KONGO Q145 HVQ Q145 FOXEE", "KONGO Q145 FOXEE"); // Q145
+	result = result.replaceAll("TRPOD Q409 CRPLR Q409 OKNEE", "TRPOD Q409 OKNEE"); // Q409
 }
 
 function add_sids_and_stars_to_cdrs (result = "") {
