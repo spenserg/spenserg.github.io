@@ -10209,6 +10209,18 @@ KILM RDU BBDOL PAATS4 KPHL
 					result += "<br/>PP<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KPHL PTW CHLSE DIANO LYKOM T445 ROC T608 WOZEE LINNG3 CYYZ\" readonly>";
 					break;
 			/* Latin Dest */
+				case "AUA": // PHL-AUA // Updated 12-27-2026
+					result += "<!-- Updated 12-27-2026 P -->";
+					result += "<br/><br/><b>Standard Route:</b>";
+					result += "<br/><input style=\"width:75%\" value=\"KPHL OOD TEBEE HAYDO SIE B24 LYNUS SILLY Y494 HOBOH Y488 SAUCR L453 ASIVO CDO UT19 BEROX TNCA\" readonly>";
+					result += "<br/><br/>West<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KPHL OOD TEBEE HAYDO TRPOD Q409 CRPLR SKARP Y327 IDOLS CARPX AR3 CASPR Y307 NUCAR Y374 RUMFO Y298 KNSLY Y398 JOSES UA315 VESKA TNCA\" readonly>";
+					break;
+				case "GCM": // PHL-GCM // Updated 12-27-2026
+					result += "<!-- Updated 12-27-2026 P -->";
+					result += "<br/><br/><b>Standard Route:</b>";
+					result += "<br/><input style=\"width:75%\" value=\"KPHL STOEN Q75 GSO Q83 WOPNR Q93 MCLAW Y442 FUNDI UM335 ALVEK UM328 UCL UZ313 LACET UL465 GCM MWCR\" readonly>";
+					result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KPHL OOD TEBEE HAYDO TRPOD Q409 CRPLR BGBRD Q101 SKARP Y313 IDOLS JAZZI Y319 URSUS UL780 ULBAS UM330 GCM MWCR\" readonly>";
+					break;
 				case "STI":  // PHL-STI // Updated 08-22-2026
 					// TODO 
 					result += "<!-- Updated 08-22-2026 P -->";
