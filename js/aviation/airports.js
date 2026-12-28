@@ -72,9 +72,10 @@ get_cutoff = function (sta = "") {
 	return ["ZZZ","ZZZZZZZZ","N",0];
 }
 
-airport_extra = function (dptr = "XXX", arvl = "XXX", tail = null, ac_type = null, result = "") {
+airport_extra = function (dptr = "XXX", arvl = "XXX", tail = null, ac_type = null, full_result = "") {
 	dptr = ((dptr.length == 4) ? convert_iata(dptr) : dptr);
 	arvl = ((arvl.length == 4) ? convert_iata(arvl) : arvl);
+	var result = "";
 	
 	// A012
 	if (is_atwelve(arvl)) { result += "<br/><b>" + arvl + " is an A012 Airport<\/b>"; }
@@ -766,7 +767,7 @@ airport_extra = function (dptr = "XXX", arvl = "XXX", tail = null, ac_type = nul
 	}
 
 	result = add_sara_rmks(arvl, result);
-	return result;
+	return full_result + ((result.length == 0) ? "" : "<br/>") + result;
 }
 
 change_flow = function (airport = null, new_config = null, override_duplicated = false) {
