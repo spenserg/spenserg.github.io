@@ -9,7 +9,7 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 				case "CLT": // ANU-CLT // Updated 11-28-2026
 					result += "<!-- Updated 11-28-2026 P -->";
 					result += "<br/><br/><b>Standard Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"TAPA ELOPO Y290 SLUGO Y355 HELAX L450 LETON L451 JAINS Y436 PITRW STOCR7 KCLT\" readonly>";
+					result += "<br/><input style=\"width:75%\" value=\"ANU ELOPO Y318 DONQU LETON L451 JAINS Y436 PITRW KCLT\" readonly>";
 					result += "<br/><br/>North/L455<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"TAPA ELOPO B520 PJM SLUGO Y355 PLING M423 LENNT L455 DUNIG L375 JAINS Y436 PITRW STOCR7 KCLT\" readonly>";
 					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"TAPA ANU ELOPO Y318 DONQU Y185 MANLE Q89 SHRKS Q77 WIGVO PONZE BANKR8 KCLT\" readonly>";
 					break;
@@ -997,6 +997,11 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 
 		case "STT": // St. Thomas/CYRIL E KING
 			switch (arvl) {
+				case "CLT": // STT-CLT // Updated 12-28-2026
+					result += "<!-- Updated 12-28-2026 P -->";
+					result += "<br/><br/><b>Standard Route:</b>";
+					result += "<br/><input style=\"width:75%\" value=\"TIST PALCO RTE6 SJU ACONY Y185 DONQU Y356 CERDA LETON L451 JAINS Y436 PITRW STOCR7 KCLT\" readonly>";
+					break;
 				case "DFW": // STT-DFW // Updated 01-01-1965
 					result += "<!-- Updated 01-01-1965 -->";
 					break;
