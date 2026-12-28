@@ -16,11 +16,15 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 				case "MIA": // ANU-MIA // Updated 11-28-2026
 					result += "<!-- Updated 11-28-2026 P -->";
 					result += "<br/><br/><b>Standard Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"TAPA ELOPO L577 STIIV Y280 ACONY Y308 MADIZ VIICE2 KMIA\" readonly>";
+					result += "<br/><input style=\"width:75%\" value=\"TAPA ANU UG633 GABAR Y280 ACONY Y308 MADIZ VIICE2 KMIA\" readonly>";
+					result += "<br/><br/>North<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"TAPA ANU B520 ELOPO Y355 RENAH DAAST FIROL BNFSH3 KMIA\" readonly>";
+					result += "<br/>South<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"TAPA ANU UG633 GABAR G633 TUUNA AQABA KATOK UM348 ALBBE M348 MEDKO UM348 OTOSI UL218 MIROM UZ539 ZEUSS VIICE2 KMIA\" readonly>";
 					break;
 				case "JFK": // ANU-JFK // Updated 01-01-1965
 					result += "<br/><br/><b>Standard Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"\" readonly>"; // TODO
+					result += "<br/><input style=\"width:75%\" value=\"TAPA ANU ELOPO B520 PJM L329 KEEKA L459 SAVIK Y486 MOUGH Y495 CAMRN KJFK\" readonly>";
+					result += "<br/><br/>West<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"TAPA ANU ELOPO Y318 DONQU Y356 CERDA Y439 SLUKA L452 OXANA AR8 ECG ORF SAWED Q108 SIE CAMRN5 KJFK\" readonly>";
+					result += "<br/><br/>West/162NM<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"TAPA ANU ELOPO Y318 DONQU Y185 RENAH Y355 NUCAR PELCN Y309 FLRDA SAGGY CHIEZ Q161 KALDA Q108 SIE CAMRN5 KJFK\" readonly>";
 					break;
 			}
 		break; // End of ANU
@@ -558,7 +562,10 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 			switch (arvl) {
 				case "MIA": // KIN-MIA // Updated 01-01-1965
 					result += "<br/><br/><b>Standard Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"\" readonly>"; // TODO
+					result += "<br/><input style=\"width:75%\" value=\"MKJP RADOK UT172 BEMOL UL417 LENAX UL795 ALTIB UM779 ZEUSS VIICE2 KMIA\" readonly>";
+					result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MKJP LEXUV5 VIKRO UL347 VESDA UL218 MIROM UZ539 ZEUSS VIICE2 KMIA\" readonly>";
+					result += "<br/>West<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MKJP KEMBO A511 SIA UL332 UCL UG448 IKBIX SNDBR3 KMIA\" readonly>";
+					result += "<br/><br/>East/Cuba Avoid<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MKJP PISUL G633 KEBET UM594 GOVEV UQ301 JOSES Y586 MADIZ VIICE2 KMIA\" readonly>";
 					break;
 			}
 		break; // End of KIN
