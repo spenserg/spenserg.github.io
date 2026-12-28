@@ -1060,7 +1060,7 @@ function cdrdoc_parse (text = "") {
 	Object.keys(cdr_combos).forEach(function(key, val){
 	    result += '\n\t\tcase "' + key + '": return {';
 		for (let i = 0; i < cdr_combos[key].length; i++) {
-			result += '\n\t\t\t"' + cdr_combos[key][i][3] + '" : "' + ((cdr_combos[key][i][7].localeCompare("Y") == 0) ? 1 : 0) + cdr_combos[key][i][6] + '"';
+			result += '\n\t\t\t"' + cdr_combos[key][i][3] + '" : "' + ((cdr_combos[key][i][7].localeCompare("Y") == 0) ? 1 : 0) + remove_common_cdr_redundancies(cdr_combos[key][i][6]) + '"';
 			if (i < (cdr_combos[key].length - 1)) { result += ', '; }
 		}
 		result += '\n\t\t}; break;';
