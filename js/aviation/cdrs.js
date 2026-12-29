@@ -27270,5 +27270,5 @@ get_cdrs_from_doc = function(dptr = "XXX", dest = "YYY") {
 			"S1" : "1CYYZ KEPTA3 BMPAH AEVON GASSY BGR VITUX SASUG PERLU BURIN6 CYYT"
 		}; break;
 	}
-	return {};
+	return null;
 };
