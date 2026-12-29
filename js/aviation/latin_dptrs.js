@@ -849,6 +849,12 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 				case "DFW": // QRO-DFW // Updated 01-01-1965
 					result += "<!-- Updated 01-01-1965 -->";
 					break;
+				case "LAX": // PVR-LAX // Updated 12-29-2026
+					result += "<!-- Updated 12-29-2026 P -->";
+					result += "<br/><br/><b>Standard Route:</b>";
+					result += "<br/><input style=\"width:75%\" value=\"MMPR BOBDI UT4 LMM UT8 PPE J93 AMMOR OLAAA2 KLAX\" readonly>";
+					result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MMPR BOBDI UT4 LMM UJ3 HMO J92 TUS J2 GBN J104 WLVRN ESTWD HLYWD1 KLAX\" readonly>";
+					break;
 				case "PHX": // PVR-PHX // Updated 12-29-2026
 					result += "<!-- Updated 12-29-2026 P -->";
 					result += "<br/><br/><b>Standard Route:</b>";
