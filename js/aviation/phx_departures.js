@@ -1131,6 +1131,13 @@ phx_departures = function (arvl = "XXX", tail = null, ac_type = null, result = "
 			result += "<br/><input style=\"width:75%\" value=\"KPHX TFD4 TFD DINGO6 KTUS\" readonly>";
 			// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 11-07-2026
 			break;
+
+/*  Latin Dest */
+		case "PVR": // PHX-PVR // Updated 12-29-2026
+			result += "<!-- Updated 12-29-2026 P -->";
+			result += "<br/><br/><b>Standard Route:</b>";
+			result += "<br/><input style=\"width:75%\" value=\"KPHX STRRM1 TUS J92 VYLLA UT12 CUL UJ7 MZT J141 OBRUG MMPR\" readonly>";
+			break;
 	}
 	return result;
 } // End of PHX
