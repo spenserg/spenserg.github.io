@@ -469,9 +469,10 @@ airport_extra = function (dptr = "XXX", arvl = "XXX", tail = null, ac_type = nul
 	}
 	if (["BAQ","BOG","CLO","CTG","MDE"].includes(dptr)) {
 		// Colombia Ops
-		result += "<br/>FP must be filed 60 mins before etd and expire 45 mins after p-time. RF 7001C DLA";
-		result += "<br/>Colombia does not accept CHG messages. Must cancel/refile";
 		result += "<br/>Colombia departures must have an alternate";
+		result += "<br/>FP must be filed 60 mins before etd and expire 45 mins after p-time. RF 7001C DLA";
+		result += "<br/>Colombia does not accept CHG messages. Must cancel/refile. Copy ATC filing address and send:";
+		result += "<br/><input style=\"width:25em\" value=\"(CNL-FPL-AALXXXX-SKBOTIME-KDFW-DOF/YYMMDD)\" readonly><br/>"
 	}
 	if (["LIM","CIX","TRU","PIO"].includes(dptr)) {
 		// Peru Ops
