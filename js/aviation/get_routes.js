@@ -2,14 +2,18 @@ get_routes = function(dptr = "XXX", arvl = "XXX", tail = null, ac_type = null, r
 	dptr = ((dptr.length == 4) ? convert_iata(dptr) : dptr);
 	arvl = ((arvl.length == 4) ? convert_iata(arvl) : arvl);
 
+	var cdrs_last_checked = "2026-12-27";
+
 	var cdr_obj = get_cdrs_from_doc(convert_icao(dptr), convert_icao(arvl));
-	var cdr_obj_str = "<br/><br/><b>CDRS As of 2026-12-27</b>";
-	Object.keys(cdr_obj).forEach(function(key, val) {
-		cdr_obj_str += "<br/>" + key + "<span style=\"color:" +
-			( (cdr_obj[key].substring(0,1).localeCompare("1") == 0) ? ("red\"> (Coord Req)") : ("green\"> (Ok to File)") ) +
-			"</span>: <input style=\"width:75%\" value=\"" + cdr_obj[key].substring(1) + "\" readonly>";
-	});
-	
+	var cdr_obj_str = "<br/><br/><b>No CDRS as of " + cdrs_last_checked + "</b>";
+	if (cdr_obj !== null) {
+		cdr_obj_str = "<br/><br/><b>CDRS as of " + cdrs_last_checked + "</b>";
+		Object.keys(cdr_obj).forEach(function(key, val) {
+			cdr_obj_str += "<br/>" + key + "<span style=\"color:" +
+				( (cdr_obj[key].substring(0,1).localeCompare("1") == 0) ? ("red\"> (Coord Req)") : ("green\"> (Ok to File)") ) +
+				"</span>: <input style=\"width:75%\" value=\"" + cdr_obj[key].substring(1) + "\" readonly>";
+		});
+	}
 	if (is_latin(dptr)) {
 		return latin_departures (arvl, dptr, tail, ac_type, result);
 	}
