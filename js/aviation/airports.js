@@ -206,6 +206,8 @@ airport_extra = function (dptr = "XXX", arvl = "XXX", tail = null, ac_type = nul
 */
 			break;
 		case "MIA":
+			result += "<br/>ODD - ALTNN, FLMGO";
+			result += "<br/>EVEN - FOLZZ, GLADZ, HURCN";
 			// result += "<br/>MIA - GLADZ EAST FLOW // BNGOS WEST FLOW"; // TODO: Is this still a thing?
 			break;
 		case "MKE":
