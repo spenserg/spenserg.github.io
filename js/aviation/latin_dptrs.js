@@ -662,8 +662,10 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 
 		case "MLM": // Morelia/GEN FRANCISCO J MUJICA INTL
 			switch (arvl) {
-				case "DFW": // MLM-DFW // Updated 01-01-1965
-					result += "<!-- Updated 01-01-1965 -->";
+				case "DFW": // MLM-DFW // Updated 12-29-2026
+					result += "<!-- Updated 12-29-2026 P -->";
+					result += "<br/><br/><b>Standard Route:</b>";
+					result += "<br/><input style=\"width:75%\" value=\"MMMM MLM V39 BJX UJ40 SLP UJ45 MTY UJ11E NLD J22 LRD J21 SAT J23 SPURS GUTZZ BOOVE7 KDFW\" readonly>";
 					break;
 			}
 		break; // End of MLM
@@ -844,8 +846,13 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 
 		case "PVR": // Puerto Vallarta/LIC GUSTAVO DIAZ ORDAZ INTL
 			switch (arvl) {
-				case "DFW": // PVR-DFW // Updated 01-01-1965
+				case "DFW": // QRO-DFW // Updated 01-01-1965
 					result += "<!-- Updated 01-01-1965 -->";
+					break;
+				case "PHX": // PVR-PHX // Updated 12-29-2026
+					result += "<!-- Updated 12-29-2026 P -->";
+					result += "<br/><br/><b>Standard Route:</b>";
+					result += "<br/><input style=\"width:75%\" value=\"MMPR BOBDI UT4 LMM UJ3 HMO J92 TUS HOTTT PINNG1 KPHX\" readonly>";
 					break;
 			}
 		break; // End of PVR
