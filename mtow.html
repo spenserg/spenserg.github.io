@@ -1375,6 +1375,8 @@ remove_common_cdr_redundancies = function(result = "") {
 	result = result.replaceAll("KPASA Q99 CAMJO Q99 BLAAN", "KPASA Q99 BLAAN"); // Q99
 	result = result.replaceAll("KONGO Q145 HVQ Q145 FOXEE", "KONGO Q145 FOXEE"); // Q145
 	result = result.replaceAll("TRPOD Q409 CRPLR Q409 OKNEE", "TRPOD Q409 OKNEE"); // Q409
+
+	return result;
 }
 
 function add_sids_and_stars_to_cdrs (result = "") {
