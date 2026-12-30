@@ -78,7 +78,7 @@ airport_extra = function (dptr = "XXX", arvl = "XXX", tail = null, ac_type = nul
 	var result = "";
 	
 	// A012
-	if (is_atwelve(arvl)) { result += "<br/><b>" + arvl + " is an A012 Airport<\/b>"; }
+	if (is_atwelve(arvl)) { result += "<br/><b>" + arvl + "/" + convert_icao(arvl) + " is an A012 Airport<\/b>"; }
 
 	// 27K for 737-NGs
 	if (["738K", "738R"].includes(ac_type) && ["BDL","BJX","BOS","BUR","BZN","DCA","DEN","FAT","GUA","HDN","LAS","LGA","MDE","MEX","PHX","PSP","PVD","QRO","RDU","RNO","RTB","SBA","SBP","SJO","SJU","SNA","STT","SXM"].includes(dptr)) {
