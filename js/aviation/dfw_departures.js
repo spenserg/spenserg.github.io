@@ -2487,18 +2487,28 @@ dfw_departures = function (arvl = "XXX", tail = null, ac_type = null, result = "
 			result += "<br/>1E<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KDFW MRSSH3 ZALEA SWEUP IAH CRP J29 MTY UJ11 BEROS UJ31 SLP V39 BJX MMLO\" readonly>";
 			result += "<br/>1W<span style=\"color:red\"> (Coord Req)</span>: <input class=\"cdr_input\" style=\"width:75%\" value=\"KDFW WSTEX2 DOSXX SJT JCT SAT LRD NLD UJ11 BEROS UJ31 SLP V39 BJX MMLO\" readonly>";
 			break;
+		case "MMM": // Updated 12-29-2026
+			result += "<!-- Updated 12-29-2026 P -->";
+			result += "<br/><br/>Standard: <input style=\"width:75%\" value=\"KDFW NELYN6 SAT J21 LRD J22 NLD UJ11 MTY UJ45 SLP UJ40 ANIDA MLM MMMM\" readonly>";
+			result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KDFW DARTZ9 TNV CRP J25 SLP UJ40 ANIDA MLM MMMM\" readonly>";
+			result += "<br/><br/>East via TAM<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KDFW DARTZ9 TNV PSX J177 TAM UJ14 TMN UJ14 QET UJ17 MLM MMMM\" readonly>";
+			break;
 		case "OAX": // DFW-OAX // Updated 12-29-2026
 			result += "<!-- Updated 12-29-2026 P -->";
-			// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 08-16-2026
 			result += "<br/><br/>Standard: <input style=\"width:75%\" value=\"KDFW NELYN6 HOARY CRP J25 MAM UT151 OAX MMOX\" readonly>";
 			result += "<br/><br/>West<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KDFW NELYN6 SAT J21 LRD J22 NLD V39 CDR V39 SLP V43 PTJ V32 TLC V27 TEQ V27 OAX MMOX\" readonly>";
 			break;
 		case "QRO": // DFW-QRO  // DFW-QRO // Updated 08-16-2026
 			result += "<!-- Updated 08-16-2026 P -->";
-			// result += "<br/><br/><b>Faa Pref Route:</b>"; // No FAA Pref route as of 08-16-2026
 			result += "<br/><br/>Standard: <input style=\"width:75%\" value=\"KDFW NELYN6 SAT J21 LRD J22 NLD UJ11 MTY UJ45 QET MMQT\" readonly>";
 			result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KDFW DARTZ9 TNV PSX J29 MTY UJ45 QET MMQT\" readonly>";
 			// result += "<br/><br/><b>CDRS</b>"; // No CDRs as of 08-16-2026
+			break;
+		case "SLP": // Updated 12-29-2026
+			result += "<!-- Updated 12-29-2026 P -->";
+			result += "<br/><br/>Standard: <input style=\"width:75%\" value=\"KDFW NELYN6 SAT J21 LRD J22 NLD UJ40 SLW UJ31 SLP MMSP\" readonly>";
+			result += "<br/><br/>East<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KDFW DARTZ9 TNV CRP J25 SLP MMSP\" readonly>";
+			result += "<br/><br/>East via TAM<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"KDFW DARTZ9 TNV PSX J177 TAM UJ14 TMN UT147 SLP MMSP\" readonly>";
 			break;
 	}
 	return result;
