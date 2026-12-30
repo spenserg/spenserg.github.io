@@ -1002,7 +1002,7 @@ function cdrdoc_parse (text = "") {
 		*/
 		if (is_authorized(z[1]) && is_authorized(z[2]) && !skip_adnl.includes(z[1]) && !skip_adnl.includes(z[2])) {
 			// cdr return list
-			var cdr_root_name = z[1] + z[2];
+			var cdr_root_name = z[3] + ((convert_icao(z[2]).substring(0,1).localeCompare("M") == 0) ? (convert_iata(z[2]).substr(1,3)) : z[2]);
 			if (cdr_combos[cdr_root_name] == null) {
 				cdr_combos[cdr_root_name] = [];
 			}
