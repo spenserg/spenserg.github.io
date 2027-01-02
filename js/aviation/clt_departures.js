@@ -1639,6 +1639,11 @@ KCLT WEAZL8 CLAWD HVQ J8 IIU FAM KXNA
 			break;
 
 		/* Latin Arvls */
+		case "AUA": // CLT-AUA // Updated 01-02-2027
+			result += "<!-- Updated 01-02-2027 P -->";
+			result += "<br/><br/><b>Standard Route:</b>";
+			result += "<br/><input style=\"width:75%\" value=\"KCLT KWEEN8 PITRW Y436 JAINS L451 IORIO L450 SEKAR UL450 BEROX TNCA\" readonly>";
+			break;
 		case "POP": // CLT-POP // Updated 08-22-2026
 			result += "<!-- Updated 08-22-2026 P -->";
 			result += "<br/><br/><b>Standard Route:</b>";
