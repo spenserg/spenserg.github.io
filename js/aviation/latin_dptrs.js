@@ -329,9 +329,10 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 
 		case "DGO": // Durango/DURANGO INTL
 			switch (arvl) {
-				case "DFW": // DGO-DFW // Updated 01-01-1965
+				case "DFW": // DGO-DFW // Updated 01-02-2027
+					result += "<!-- Updated 01-02-2027 P -->";
 					result += "<br/><br/><b>Standard Route:</b>";
-					result += "<br/><input style=\"width:75%\" value=\"\" readonly>"; // TODO
+					result += "<br/><input style=\"width:75%\" value=\"MMDO DGO UJ20 MOV UJ31 PNG CSI GUTZZ BOOVE7 KDFW\" readonly>";
 					break;
 			}
 		break; // End of DGO
@@ -648,6 +649,12 @@ latin_departures = function (arvl = "XXX", dptr = "XXX", tail = null, ac_type = 
 			switch (arvl) {
 				case "DFW": // MGA-DFW // Updated 01-01-1965
 					result += "<!-- Updated 01-01-1965 -->";
+					break;
+				case "MIA": // MGA-MIA // Updated 01-02-2027
+					result += "<!-- Updated 01-02-2027 P -->";
+					result += "<br/><br/><b>Standard Route:</b>";
+					result += "<br/><input style=\"width:75%\" value=\"MNMG ILESU UZ512 TALAG UA754 BTO UZ498 PABEL UL471 IKBIX SNDBR3 KMIA\" readonly>";
+					result += "<br/><br/>West/Cuba Avoid<span style=\"color:green\"> (Ok to File)</span>: <input style=\"width:75%\" value=\"MNMG ILESU UZ512 TALAG UA754 BTO UB881 CUN UM219 XOPGI UB646 CANOA SNDBR3 KMIA\" readonly>";
 					break;
 			}
 		break; // End of MGA
